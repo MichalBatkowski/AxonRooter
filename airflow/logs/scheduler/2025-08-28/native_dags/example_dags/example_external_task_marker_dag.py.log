@@ -1,0 +1,63 @@
+[2025-08-28T10:10:56.922+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.921+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59494)
+[2025-08-28T10:10:56.927+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.927+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59494
+[2025-08-28T10:10:56.943+0000] {processor.py:161} INFO - Started process (PID=59494) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-08-28T10:10:56.947+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py for tasks to queue
+[2025-08-28T10:10:56.950+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.949+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-08-28T10:10:56.954+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.953+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-08-28T10:10:56.971+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.969+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_external_task_marker_child>
+[2025-08-28T10:10:56.974+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.974+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_external_task_marker_parent>
+[2025-08-28T10:10:56.976+0000] {processor.py:840} INFO - DAG(s) 'example_external_task_marker_child', 'example_external_task_marker_parent' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-08-28T10:10:56.980+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.980+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:10:56.982+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.982+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:10:57.025+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.023+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_external_task_marker_child) changed
+[2025-08-28T10:10:57.034+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.034+0000] {plugins_manager.py:332} DEBUG - Plugins are already loaded. Skipping.
+[2025-08-28T10:10:57.041+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.040+0000] {plugins_manager.py:410} DEBUG - Initialize custom taskinstance deps plugins
+[2025-08-28T10:10:57.066+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.066+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_external_task_marker_child) is unchanged. Skipping writing to DB
+[2025-08-28T10:10:57.071+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.070+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_external_task_marker_parent) changed
+[2025-08-28T10:10:57.079+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.078+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_external_task_marker_parent) is unchanged. Skipping writing to DB
+[2025-08-28T10:10:57.081+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.081+0000] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-08-28T10:10:57.113+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.113+0000] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_child to None, run_after=None
+[2025-08-28T10:10:57.127+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.126+0000] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_parent to None, run_after=None
+[2025-08-28T10:10:57.167+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py took 0.246 seconds
+[2025-08-28T10:11:27.867+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.865+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59560)
+[2025-08-28T10:11:27.870+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.869+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59560
+[2025-08-28T10:11:27.884+0000] {processor.py:161} INFO - Started process (PID=59560) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-08-28T10:11:27.886+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py for tasks to queue
+[2025-08-28T10:11:27.888+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.888+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-08-28T10:11:27.891+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.891+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-08-28T10:11:27.908+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.906+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_external_task_marker_child>
+[2025-08-28T10:11:27.910+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.910+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_external_task_marker_parent>
+[2025-08-28T10:11:27.912+0000] {processor.py:840} INFO - DAG(s) 'example_external_task_marker_child', 'example_external_task_marker_parent' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-08-28T10:11:27.915+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.915+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:27.917+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.916+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:27.944+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.944+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_external_task_marker_child) changed
+[2025-08-28T10:11:27.952+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.952+0000] {plugins_manager.py:332} DEBUG - Plugins are already loaded. Skipping.
+[2025-08-28T10:11:27.954+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.953+0000] {plugins_manager.py:410} DEBUG - Initialize custom taskinstance deps plugins
+[2025-08-28T10:11:27.971+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.970+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_external_task_marker_child) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:27.975+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.974+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_external_task_marker_parent) changed
+[2025-08-28T10:11:27.982+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.982+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_external_task_marker_parent) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:27.984+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.984+0000] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-08-28T10:11:28.019+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.019+0000] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_child to None, run_after=None
+[2025-08-28T10:11:28.029+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.028+0000] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_parent to None, run_after=None
+[2025-08-28T10:11:28.069+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py took 0.204 seconds
+[2025-08-28T10:12:00.961+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:00.960+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59626)
+[2025-08-28T10:12:00.965+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:00.965+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59626
+[2025-08-28T10:12:00.983+0000] {processor.py:161} INFO - Started process (PID=59626) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-08-28T10:12:00.986+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py for tasks to queue
+[2025-08-28T10:12:00.989+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:00.989+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-08-28T10:12:00.994+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:00.994+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-08-28T10:12:01.011+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.008+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_external_task_marker_parent>
+[2025-08-28T10:12:01.016+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.015+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_external_task_marker_child>
+[2025-08-28T10:12:01.019+0000] {processor.py:840} INFO - DAG(s) 'example_external_task_marker_parent', 'example_external_task_marker_child' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-08-28T10:12:01.025+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.025+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:12:01.028+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.028+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:12:01.056+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.055+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_external_task_marker_parent) changed
+[2025-08-28T10:12:01.078+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.077+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_external_task_marker_parent) is unchanged. Skipping writing to DB
+[2025-08-28T10:12:01.082+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.081+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_external_task_marker_child) changed
+[2025-08-28T10:12:01.087+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.087+0000] {plugins_manager.py:332} DEBUG - Plugins are already loaded. Skipping.
+[2025-08-28T10:12:01.089+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.089+0000] {plugins_manager.py:410} DEBUG - Initialize custom taskinstance deps plugins
+[2025-08-28T10:12:01.102+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.102+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_external_task_marker_child) is unchanged. Skipping writing to DB
+[2025-08-28T10:12:01.105+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.104+0000] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-08-28T10:12:01.142+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.141+0000] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_child to None, run_after=None
+[2025-08-28T10:12:01.154+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.153+0000] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_parent to None, run_after=None
+[2025-08-28T10:12:01.202+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_external_task_marker_dag.py took 0.243 seconds

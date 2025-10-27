@@ -1,0 +1,84 @@
+[2025-08-28T10:10:51.285+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.283+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59472)
+[2025-08-28T10:10:51.292+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.291+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59472
+[2025-08-28T10:10:51.317+0000] {processor.py:161} INFO - Started process (PID=59472) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:10:51.327+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-08-28T10:10:51.331+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.330+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:10:51.338+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.338+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:10:51.609+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.607+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_dag_decorator>
+[2025-08-28T10:10:51.615+0000] {processor.py:840} INFO - DAG(s) 'example_dag_decorator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:10:51.619+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.618+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:10:51.623+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.622+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:10:51.654+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.653+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_dag_decorator) changed
+[2025-08-28T10:10:51.666+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.665+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:10:51.675+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.675+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:10:51.684+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.683+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:10:51.701+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.700+0000] {serialized_dag.py:180} DEBUG - Writing Serialized DAG: example_dag_decorator to the DB
+[2025-08-28T10:10:51.713+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.712+0000] {serialized_dag.py:182} DEBUG - DAG: example_dag_decorator written to the DB
+[2025-08-28T10:10:51.723+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.723+0000] {dagbag.py:701} DEBUG - Syncing DAG permissions: example_dag_decorator to the DB
+[2025-08-28T10:10:51.913+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.912+0000] {override.py:1090} DEBUG - Not syncing DAG-level permissions for DAG 'DAG:example_dag_decorator' as access control is unset.
+[2025-08-28T10:10:51.915+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.915+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:10:51.943+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.942+0000] {dag.py:3954} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-08-28T10:10:51.995+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py took 0.713 seconds
+[2025-08-28T10:11:22.382+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.380+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59539)
+[2025-08-28T10:11:22.385+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.385+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59539
+[2025-08-28T10:11:22.413+0000] {processor.py:161} INFO - Started process (PID=59539) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:11:22.415+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-08-28T10:11:22.421+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.420+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:11:22.425+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.425+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:11:22.660+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.658+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_dag_decorator>
+[2025-08-28T10:11:22.662+0000] {processor.py:840} INFO - DAG(s) 'example_dag_decorator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:11:22.672+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.671+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:22.674+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.673+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:22.699+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.699+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_dag_decorator) changed
+[2025-08-28T10:11:22.713+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.712+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:22.720+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.719+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:22.727+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.727+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:22.744+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.743+0000] {serialized_dag.py:180} DEBUG - Writing Serialized DAG: example_dag_decorator to the DB
+[2025-08-28T10:11:22.755+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.754+0000] {serialized_dag.py:182} DEBUG - DAG: example_dag_decorator written to the DB
+[2025-08-28T10:11:22.757+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.757+0000] {dagbag.py:701} DEBUG - Syncing DAG permissions: example_dag_decorator to the DB
+[2025-08-28T10:11:22.978+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.977+0000] {override.py:1090} DEBUG - Not syncing DAG-level permissions for DAG 'DAG:example_dag_decorator' as access control is unset.
+[2025-08-28T10:11:22.980+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:22.979+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:23.011+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:23.008+0000] {dag.py:3954} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-08-28T10:11:23.064+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py took 0.684 seconds
+[2025-08-28T10:11:54.205+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.203+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59605)
+[2025-08-28T10:11:54.211+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.210+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59605
+[2025-08-28T10:11:54.227+0000] {processor.py:161} INFO - Started process (PID=59605) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:11:54.231+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-08-28T10:11:54.235+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.235+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:11:54.242+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.242+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:11:54.508+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.505+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_dag_decorator>
+[2025-08-28T10:11:54.510+0000] {processor.py:840} INFO - DAG(s) 'example_dag_decorator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:11:54.516+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.515+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:54.520+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.519+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:54.550+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.550+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_dag_decorator) changed
+[2025-08-28T10:11:54.565+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.564+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:54.572+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.571+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:54.581+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.581+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:54.598+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.597+0000] {serialized_dag.py:180} DEBUG - Writing Serialized DAG: example_dag_decorator to the DB
+[2025-08-28T10:11:54.613+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.613+0000] {serialized_dag.py:182} DEBUG - DAG: example_dag_decorator written to the DB
+[2025-08-28T10:11:54.617+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.617+0000] {dagbag.py:701} DEBUG - Syncing DAG permissions: example_dag_decorator to the DB
+[2025-08-28T10:11:54.806+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.805+0000] {override.py:1090} DEBUG - Not syncing DAG-level permissions for DAG 'DAG:example_dag_decorator' as access control is unset.
+[2025-08-28T10:11:54.811+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.810+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:54.843+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:54.842+0000] {dag.py:3954} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-08-28T10:11:54.901+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py took 0.698 seconds
+[2025-08-28T10:12:25.547+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:25.546+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59670)
+[2025-08-28T10:12:25.553+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:25.553+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59670
+[2025-08-28T10:12:25.576+0000] {processor.py:161} INFO - Started process (PID=59670) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:12:25.579+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-08-28T10:12:25.583+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:25.582+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:12:25.586+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:25.586+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:12:25.921+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:25.917+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_dag_decorator>
+[2025-08-28T10:12:26.037+0000] {processor.py:840} INFO - DAG(s) 'example_dag_decorator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-08-28T10:12:26.066+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:26.065+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:12:26.089+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:26.088+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:12:26.128+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:26.127+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_dag_decorator) changed
+[2025-08-28T10:12:26.148+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:26.147+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:12:26.160+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:26.159+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:12:26.176+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:26.175+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:12:26.204+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:26.203+0000] {serialized_dag.py:180} DEBUG - Writing Serialized DAG: example_dag_decorator to the DB
+[2025-08-28T10:12:26.231+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:26.230+0000] {serialized_dag.py:182} DEBUG - DAG: example_dag_decorator written to the DB
+[2025-08-28T10:12:26.241+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:26.240+0000] {dagbag.py:701} DEBUG - Syncing DAG permissions: example_dag_decorator to the DB
+[2025-08-28T10:12:26.528+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:26.528+0000] {override.py:1090} DEBUG - Not syncing DAG-level permissions for DAG 'DAG:example_dag_decorator' as access control is unset.
+[2025-08-28T10:12:26.532+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:26.532+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:12:26.575+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:26.574+0000] {dag.py:3954} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-08-28T10:12:26.636+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py took 1.091 seconds

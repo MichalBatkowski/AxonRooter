@@ -1,0 +1,64 @@
+[2025-08-28T10:10:44.844+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.843+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59464)
+[2025-08-28T10:10:44.848+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.847+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59464
+[2025-08-28T10:10:44.869+0000] {processor.py:161} INFO - Started process (PID=59464) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:10:44.872+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py for tasks to queue
+[2025-08-28T10:10:44.876+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.876+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:10:44.881+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.880+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:10:44.911+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.910+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:10:44.955+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.951+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_branch_dop_operator_v3>
+[2025-08-28T10:10:44.993+0000] {processor.py:840} INFO - DAG(s) 'example_branch_dop_operator_v3' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:10:45.048+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.046+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:10:45.074+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.073+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:10:45.158+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.157+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_branch_dop_operator_v3) changed
+[2025-08-28T10:10:45.236+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.235+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_branch_dop_operator_v3) is unchanged. Skipping writing to DB
+[2025-08-28T10:10:45.248+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.247+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:10:45.321+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.321+0000] {dag.py:3954} INFO - Setting next_dagrun for example_branch_dop_operator_v3 to 2025-08-28 10:09:00+00:00, run_after=2025-08-28 10:10:00+00:00
+[2025-08-28T10:10:45.348+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py took 0.505 seconds
+[2025-08-28T10:11:16.485+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.482+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59529)
+[2025-08-28T10:11:16.494+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.493+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59529
+[2025-08-28T10:11:16.516+0000] {processor.py:161} INFO - Started process (PID=59529) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:11:16.523+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py for tasks to queue
+[2025-08-28T10:11:16.528+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.528+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:11:16.536+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.534+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:11:16.548+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.548+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:11:16.575+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.572+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_branch_dop_operator_v3>
+[2025-08-28T10:11:16.578+0000] {processor.py:840} INFO - DAG(s) 'example_branch_dop_operator_v3' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:11:16.587+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.586+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:16.593+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.592+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:16.626+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.625+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_branch_dop_operator_v3) changed
+[2025-08-28T10:11:16.654+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.653+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_branch_dop_operator_v3) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:16.658+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.658+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:16.735+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.734+0000] {dag.py:3954} INFO - Setting next_dagrun for example_branch_dop_operator_v3 to 2025-08-28 10:10:00+00:00, run_after=2025-08-28 10:11:00+00:00
+[2025-08-28T10:11:16.822+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py took 0.340 seconds
+[2025-08-28T10:11:47.320+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.318+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59594)
+[2025-08-28T10:11:47.326+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.325+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59594
+[2025-08-28T10:11:47.347+0000] {processor.py:161} INFO - Started process (PID=59594) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:11:47.353+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py for tasks to queue
+[2025-08-28T10:11:47.360+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.359+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:11:47.368+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.367+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:11:47.380+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.379+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:11:47.402+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.399+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_branch_dop_operator_v3>
+[2025-08-28T10:11:47.410+0000] {processor.py:840} INFO - DAG(s) 'example_branch_dop_operator_v3' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:11:47.421+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.420+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:47.428+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.428+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:47.463+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.462+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_branch_dop_operator_v3) changed
+[2025-08-28T10:11:47.485+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.484+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_branch_dop_operator_v3) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:47.489+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.488+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:47.553+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.553+0000] {dag.py:3954} INFO - Setting next_dagrun for example_branch_dop_operator_v3 to 2025-08-28 10:10:00+00:00, run_after=2025-08-28 10:11:00+00:00
+[2025-08-28T10:11:47.609+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py took 0.291 seconds
+[2025-08-28T10:12:18.443+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.442+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59660)
+[2025-08-28T10:12:18.446+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.446+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59660
+[2025-08-28T10:12:18.463+0000] {processor.py:161} INFO - Started process (PID=59660) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:12:18.465+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py for tasks to queue
+[2025-08-28T10:12:18.467+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.467+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:12:18.471+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.471+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:12:18.479+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.479+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:12:18.499+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.496+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_branch_dop_operator_v3>
+[2025-08-28T10:12:18.500+0000] {processor.py:840} INFO - DAG(s) 'example_branch_dop_operator_v3' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2025-08-28T10:12:18.504+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.504+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:12:18.506+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.505+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:12:18.532+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.531+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_branch_dop_operator_v3) changed
+[2025-08-28T10:12:18.556+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.555+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_branch_dop_operator_v3) is unchanged. Skipping writing to DB
+[2025-08-28T10:12:18.558+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.558+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:12:18.618+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.618+0000] {dag.py:3954} INFO - Setting next_dagrun for example_branch_dop_operator_v3 to 2025-08-28 10:11:00+00:00, run_after=2025-08-28 10:12:00+00:00
+[2025-08-28T10:12:18.692+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py took 0.250 seconds

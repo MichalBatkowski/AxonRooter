@@ -1,0 +1,58 @@
+# Azure ML ignore file - exclude files/directories from component upload
+
+# Node.js dependencies and build artifacts
+**/node_modules/
+**/dist/
+**/build/
+**/.cache/
+**/.next/
+**/.nuxt/
+
+# Frontend specific
+streamlit_drawable_canvas/frontend/node_modules/
+streamlit_drawable_canvas/frontend/dist/
+streamlit_drawable_canvas/frontend/build/
+streamlit_drawable_canvas/frontend/.cache/
+
+# Python cache and artifacts
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.pytest_cache/
+**/.coverage
+**/.tox/
+
+# Development files
+**/.git/
+**/.gitignore
+**/.DS_Store
+**/Thumbs.db
+**/*.tmp
+**/*.temp
+
+# IDE files
+**/.vscode/
+**/.idea/
+**/*.swp
+**/*.swo
+
+# Logs
+**/logs/
+**/*.log
+
+# Large model files (we'll pass these as inputs instead)
+**/*.h5
+**/*.keras
+**/*.pkl
+**/*.joblib
+
+# Documentation
+**/docs/
+**/*.md
+**/*.rst
+
+# Tests (not needed for training)
+**/tests/
+**/test_*.py
+**/*_test.py

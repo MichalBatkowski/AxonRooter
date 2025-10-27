@@ -1,0 +1,24 @@
+[2025-08-28T10:10:58.697+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:58.695+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59502)
+[2025-08-28T10:10:58.701+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:58.700+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59502
+[2025-08-28T10:10:58.718+0000] {processor.py:161} INFO - Started process (PID=59502) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-08-28T10:10:58.721+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py for tasks to queue
+[2025-08-28T10:10:58.724+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:58.723+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-08-28T10:10:58.728+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:58.728+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-08-28T10:10:58.734+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-08-28T10:10:58.771+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py took 0.076 seconds
+[2025-08-28T10:11:31.013+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:31.012+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59568)
+[2025-08-28T10:11:31.017+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:31.017+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59568
+[2025-08-28T10:11:31.033+0000] {processor.py:161} INFO - Started process (PID=59568) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-08-28T10:11:31.036+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py for tasks to queue
+[2025-08-28T10:11:31.041+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:31.040+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-08-28T10:11:31.045+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:31.044+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-08-28T10:11:31.050+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-08-28T10:11:31.092+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py took 0.080 seconds
+[2025-08-28T10:12:03.179+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:03.176+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59634)
+[2025-08-28T10:12:03.183+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:03.182+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59634
+[2025-08-28T10:12:03.202+0000] {processor.py:161} INFO - Started process (PID=59634) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-08-28T10:12:03.205+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py for tasks to queue
+[2025-08-28T10:12:03.211+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:03.210+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-08-28T10:12:03.217+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:03.216+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-08-28T10:12:03.224+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-08-28T10:12:03.270+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/listener_plugin.py took 0.094 seconds

@@ -1,0 +1,24 @@
+[2025-08-28T10:10:58.904+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:58.902+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59504)
+[2025-08-28T10:10:58.908+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:58.907+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59504
+[2025-08-28T10:10:58.927+0000] {processor.py:161} INFO - Started process (PID=59504) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-08-28T10:10:58.931+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py for tasks to queue
+[2025-08-28T10:10:58.935+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:58.935+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-08-28T10:10:58.940+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:58.939+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-08-28T10:10:59.668+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-08-28T10:10:59.703+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py took 0.801 seconds
+[2025-08-28T10:11:31.221+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:31.219+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59570)
+[2025-08-28T10:11:31.225+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:31.225+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59570
+[2025-08-28T10:11:31.247+0000] {processor.py:161} INFO - Started process (PID=59570) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-08-28T10:11:31.249+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py for tasks to queue
+[2025-08-28T10:11:31.252+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:31.251+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-08-28T10:11:31.257+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:31.256+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-08-28T10:11:32.152+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-08-28T10:11:32.196+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py took 0.977 seconds
+[2025-08-28T10:12:03.415+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:03.413+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59636)
+[2025-08-28T10:12:03.422+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:03.422+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59636
+[2025-08-28T10:12:03.442+0000] {processor.py:161} INFO - Started process (PID=59636) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-08-28T10:12:03.445+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py for tasks to queue
+[2025-08-28T10:12:03.454+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:03.453+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-08-28T10:12:03.459+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:03.459+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-08-28T10:12:04.227+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-08-28T10:12:04.268+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py took 0.855 seconds

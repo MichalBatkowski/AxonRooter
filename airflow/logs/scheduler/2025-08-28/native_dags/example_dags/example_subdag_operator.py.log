@@ -1,0 +1,104 @@
+[2025-08-28T10:10:54.480+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.478+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59482)
+[2025-08-28T10:10:54.484+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.484+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59482
+[2025-08-28T10:10:54.501+0000] {processor.py:161} INFO - Started process (PID=59482) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:10:54.505+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2025-08-28T10:10:54.512+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.511+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:10:54.518+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.518+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:10:54.531+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.530+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:10:54.575+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.574+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:10:54.588+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.586+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_subdag_operator.section-1>
+[2025-08-28T10:10:54.590+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.590+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_subdag_operator.section-2>
+[2025-08-28T10:10:54.593+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.592+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_subdag_operator>
+[2025-08-28T10:10:54.594+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:10:54.596+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.596+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:10:54.597+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.597+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:10:54.606+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.605+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_subdag_operator) changed
+[2025-08-28T10:10:54.623+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.623+0000] {plugins_manager.py:332} DEBUG - Plugins are already loaded. Skipping.
+[2025-08-28T10:10:54.631+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.630+0000] {plugins_manager.py:410} DEBUG - Initialize custom taskinstance deps plugins
+[2025-08-28T10:10:54.659+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.659+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_subdag_operator) is unchanged. Skipping writing to DB
+[2025-08-28T10:10:54.666+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.666+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2025-08-28T10:10:54.719+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.719+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2025-08-28T10:10:54.733+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.733+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2025-08-28T10:10:54.743+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.742+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2025-08-28T10:10:54.766+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.765+0000] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-08-28T10:10:54.784+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.784+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2025-08-28T10:10:54.795+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:54.794+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2025-08-28T10:10:54.831+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py took 0.353 seconds
+[2025-08-28T10:11:25.239+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.237+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59548)
+[2025-08-28T10:11:25.243+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.242+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59548
+[2025-08-28T10:11:25.266+0000] {processor.py:161} INFO - Started process (PID=59548) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:11:25.269+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2025-08-28T10:11:25.272+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.272+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:11:25.277+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.276+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:11:25.289+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.288+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:11:25.331+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.331+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:11:25.346+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.343+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_subdag_operator.section-1>
+[2025-08-28T10:11:25.348+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.347+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_subdag_operator.section-2>
+[2025-08-28T10:11:25.350+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.349+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_subdag_operator>
+[2025-08-28T10:11:25.353+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:11:25.355+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.355+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:25.358+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.358+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:25.367+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.367+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_subdag_operator) changed
+[2025-08-28T10:11:25.382+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.382+0000] {plugins_manager.py:332} DEBUG - Plugins are already loaded. Skipping.
+[2025-08-28T10:11:25.385+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.384+0000] {plugins_manager.py:410} DEBUG - Initialize custom taskinstance deps plugins
+[2025-08-28T10:11:25.407+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.406+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_subdag_operator) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:25.409+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.408+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2025-08-28T10:11:25.469+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.468+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2025-08-28T10:11:25.482+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.481+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2025-08-28T10:11:25.490+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.489+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2025-08-28T10:11:25.514+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.513+0000] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-08-28T10:11:25.528+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.528+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2025-08-28T10:11:25.531+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:25.530+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2025-08-28T10:11:25.563+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py took 0.326 seconds
+[2025-08-28T10:11:57.956+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:57.954+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59614)
+[2025-08-28T10:11:57.959+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:57.959+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59614
+[2025-08-28T10:11:57.981+0000] {processor.py:161} INFO - Started process (PID=59614) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:11:57.984+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2025-08-28T10:11:57.987+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:57.986+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:11:57.991+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:57.991+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:11:58.001+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.000+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:11:58.047+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.047+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:11:58.061+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.059+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_subdag_operator.section-1>
+[2025-08-28T10:11:58.064+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.063+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_subdag_operator.section-2>
+[2025-08-28T10:11:58.066+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.066+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_subdag_operator>
+[2025-08-28T10:11:58.069+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:11:58.072+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.072+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:58.075+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.075+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:58.084+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.084+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_subdag_operator) changed
+[2025-08-28T10:11:58.098+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.098+0000] {plugins_manager.py:332} DEBUG - Plugins are already loaded. Skipping.
+[2025-08-28T10:11:58.102+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.101+0000] {plugins_manager.py:410} DEBUG - Initialize custom taskinstance deps plugins
+[2025-08-28T10:11:58.123+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.123+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_subdag_operator) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:58.125+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.124+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2025-08-28T10:11:58.175+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.174+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2025-08-28T10:11:58.185+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.185+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2025-08-28T10:11:58.190+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.189+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2025-08-28T10:11:58.209+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.209+0000] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-08-28T10:11:58.224+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.223+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2025-08-28T10:11:58.227+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:58.226+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2025-08-28T10:11:58.259+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py took 0.305 seconds
+[2025-08-28T10:12:29.820+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:29.818+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59679)
+[2025-08-28T10:12:29.823+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:29.823+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59679
+[2025-08-28T10:12:29.841+0000] {processor.py:161} INFO - Started process (PID=59679) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:12:29.844+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2025-08-28T10:12:29.847+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:29.847+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:12:29.857+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:29.856+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:12:29.872+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:29.871+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:12:29.928+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:29.928+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:12:29.953+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:29.951+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_subdag_operator.section-1>
+[2025-08-28T10:12:29.957+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:29.956+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_subdag_operator.section-2>
+[2025-08-28T10:12:29.960+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:29.959+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_subdag_operator>
+[2025-08-28T10:12:29.962+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-08-28T10:12:29.965+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:29.965+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:12:29.970+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:29.969+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:12:29.985+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:29.984+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_subdag_operator) changed
+[2025-08-28T10:12:30.009+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:30.007+0000] {plugins_manager.py:332} DEBUG - Plugins are already loaded. Skipping.
+[2025-08-28T10:12:30.011+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:30.011+0000] {plugins_manager.py:410} DEBUG - Initialize custom taskinstance deps plugins
+[2025-08-28T10:12:30.046+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:30.045+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_subdag_operator) is unchanged. Skipping writing to DB
+[2025-08-28T10:12:30.058+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:30.057+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2025-08-28T10:12:30.143+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:30.142+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2025-08-28T10:12:30.162+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:30.161+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2025-08-28T10:12:30.168+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:30.167+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2025-08-28T10:12:30.193+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:30.193+0000] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-08-28T10:12:30.209+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:30.208+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2025-08-28T10:12:30.215+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:30.214+0000] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2025-08-28T10:12:30.249+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py took 0.431 seconds

@@ -1,0 +1,625 @@
+[2025-08-09T11:58:50.447+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-09T11:58:50.468+0000] {__init__.py:54} DEBUG - Loading core task runner: StandardTaskRunner
+[2025-08-09T11:58:50.483+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-09T11:58:50.491+0000] {base_task_runner.py:73} DEBUG - Planning to run as the  user
+[2025-08-09T11:58:50.498+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-08-09T11:58:50.518+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Trigger Rule' PASSED: True, The task instance did not have any upstream tasks.
+[2025-08-09T11:58:50.526+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-09T11:58:50.527+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Task Instance Not Running' PASSED: True, Task is not in running state.
+[2025-08-09T11:58:50.528+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-09T11:58:50.529+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Task Instance State' PASSED: True, Task state queued was valid.
+[2025-08-09T11:58:50.529+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]>
+[2025-08-09T11:58:50.530+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Trigger Rule' PASSED: True, The task instance did not have any upstream tasks.
+[2025-08-09T11:58:50.538+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Pool Slots Available' PASSED: True, There are enough open slots in default_pool to execute the task
+[2025-08-09T11:58:50.539+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-09T11:58:50.539+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Task Concurrency' PASSED: True, Task concurrency is not set.
+[2025-08-09T11:58:50.540+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-09T11:58:50.543+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]>
+[2025-08-09T11:58:50.544+0000] {taskinstance.py:2306} INFO - Starting attempt 12 of 13
+[2025-08-09T11:58:50.565+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): submit_hyperparameter_sweep> on 2025-08-06 14:33:08.743521+00:00
+[2025-08-09T11:58:50.576+0000] {standard_task_runner.py:63} INFO - Started process 1712 to run task
+[2025-08-09T11:58:50.580+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'axonrooter_monthly_hyperparameter_tuning', 'submit_hyperparameter_sweep', 'manual__2025-08-06T14:33:08.743521+00:00', '--job-id', '41', '--raw', '--subdir', 'DAGS_FOLDER/hyperparameter_tuning_dag.py', '--cfg-path', '/tmp/tmp70bxwbc5']
+[2025-08-09T11:58:50.584+0000] {standard_task_runner.py:91} INFO - Job 41: Subtask submit_hyperparameter_sweep
+[2025-08-09T11:58:50.586+0000] {cli_action_loggers.py:70} DEBUG - Calling callbacks: [<function default_action_log at 0x7f6ba7478ca0>]
+[2025-08-09T11:58:50.641+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-09T11:58:50.649+0000] {task_command.py:426} INFO - Running <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [running]> on host b94737e356df
+[2025-08-09T11:58:50.650+0000] {settings.py:363} DEBUG - Disposing DB connection pool (PID 1712)
+[2025-08-09T11:58:50.652+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 1712)
+[2025-08-09T11:58:50.652+0000] {settings.py:298} DEBUG - settings.prepare_engine_args(): Using NullPool
+[2025-08-09T11:58:50.698+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-09T11:58:50.700+0000] {taskinstance.py:1845} DEBUG - Clearing XCom data
+[2025-08-09T11:58:50.717+0000] {retries.py:91} DEBUG - Running RenderedTaskInstanceFields.write with retries. Try 1 of 3
+[2025-08-09T11:58:50.744+0000] {retries.py:91} DEBUG - Running RenderedTaskInstanceFields._do_delete_old_records with retries. Try 1 of 3
+[2025-08-09T11:58:50.758+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='axonrooter_monthly_hyperparameter_tuning' AIRFLOW_CTX_TASK_ID='submit_hyperparameter_sweep' AIRFLOW_CTX_EXECUTION_DATE='2025-08-06T14:33:08.743521+00:00' AIRFLOW_CTX_TRY_NUMBER='12' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-08-06T14:33:08.743521+00:00'
+[2025-08-09T11:58:50.760+0000] {__init__.py:119} DEBUG - Preparing lineage inlets and outlets
+[2025-08-09T11:58:50.761+0000] {__init__.py:158} DEBUG - inlets: [], outlets: []
+[2025-08-09T11:58:50.762+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-08-09T11:58:50.764+0000] {hyperparameter_tuning_dag.py:72} INFO - Starting hyperparameter sweep submission...
+[2025-08-09T11:58:50.765+0000] {hyperparameter_tuning_dag.py:75} INFO - Importing Azure ML SDK modules...
+[2025-08-09T11:58:50.766+0000] {hyperparameter_tuning_dag.py:81} INFO - Azure ML SDK imports successful
+[2025-08-09T11:58:50.766+0000] {hyperparameter_tuning_dag.py:88} INFO - Getting Azure ML connection...
+[2025-08-09T11:58:50.778+0000] {base.py:84} INFO - Using connection ID 'azure_ml_conn' for task execution.
+[2025-08-09T11:58:50.779+0000] {hyperparameter_tuning_dag.py:91} INFO - Got connection object
+[2025-08-09T11:58:50.780+0000] {hyperparameter_tuning_dag.py:94} INFO - Got extra fields: ['tenant_id', 'client_id', 'client_secret', 'subscription_id', 'resource_group', 'workspace_name']
+[2025-08-09T11:58:50.781+0000] {hyperparameter_tuning_dag.py:96} INFO - Creating credentials...
+[2025-08-09T11:58:50.783+0000] {hyperparameter_tuning_dag.py:102} INFO - Credentials created
+[2025-08-09T11:58:50.783+0000] {hyperparameter_tuning_dag.py:104} INFO - Creating ML client...
+[2025-08-09T11:58:50.839+0000] {hyperparameter_tuning_dag.py:112} INFO - Connected to Azure ML
+[2025-08-09T11:58:50.842+0000] {authority.py:75} DEBUG - Initializing with Entra authority: https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886
+[2025-08-09T11:58:50.844+0000] {_universal.py:511} INFO - Request URL: 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/v2.0/.well-known/openid-configuration'
+Request method: 'GET'
+Request headers:
+    'User-Agent': 'azsdk-python-identity/1.23.1 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+No body was attached to the request
+[2025-08-09T11:58:51.154+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'max-age=86400, private'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'P3P': 'REDACTED'
+    'x-ms-request-id': '6f7d267e-aaaa-496e-ad02-42c0fa9d8600'
+    'x-ms-ests-server': 'REDACTED'
+    'x-ms-srs': 'REDACTED'
+    'Content-Security-Policy-Report-Only': 'REDACTED'
+    'X-XSS-Protection': 'REDACTED'
+    'Set-Cookie': 'REDACTED'
+    'Date': 'Sat, 09 Aug 2025 11:58:50 GMT'
+    'Content-Length': '1753'
+[2025-08-09T11:58:51.158+0000] {authority.py:96} DEBUG - openid_config("https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/v2.0/.well-known/openid-configuration") = {'token_endpoint': '***', 'token_endpoint_auth_methods_supported': ['***', '***', '***'], 'jwks_uri': 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/discovery/v2.0/keys', 'response_modes_supported': ['query', 'fragment', 'form_post'], 'subject_types_supported': ['pairwise'], 'id_token_signing_alg_values_supported': ['***'], 'response_types_supported': ['code', 'id_token', 'code id_token', 'id_token token'], 'scopes_supported': ['openid', 'profile', 'email', 'offline_access'], 'issuer': 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/v2.0', 'request_uri_parameter_supported': False, 'userinfo_endpoint': 'https://graph.microsoft.com/oidc/userinfo', 'authorization_endpoint': '***', 'device_authorization_endpoint': '***', 'http_logout_supported': True, 'frontchannel_logout_supported': True, 'end_session_endpoint': 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/oauth2/v2.0/logout', 'claims_supported': ['sub', 'iss', 'cloud_instance_name', 'cloud_instance_host_name', 'cloud_graph_host_name', 'msgraph_host', 'aud', 'exp', 'iat', 'auth_time', 'acr', 'nonce', 'preferred_username', 'name', 'tid', 'ver', 'at_hash', 'c_hash', 'email'], 'kerberos_endpoint': 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/kerberos', 'tenant_region_scope': 'EU', 'cloud_instance_name': 'microsoftonline.com', 'cloud_graph_host_name': 'graph.windows.net', 'msgraph_host': 'graph.microsoft.com', 'rbac_url': 'https://pas.windows.net'}
+[2025-08-09T11:58:51.160+0000] {application.py:718} DEBUG - Broker enabled? None
+[2025-08-09T11:58:51.161+0000] {application.py:768} DEBUG - Region to be used: None
+[2025-08-09T11:58:51.169+0000] {telemetry.py:37} DEBUG - Generate or reuse correlation_id: 3912a17e-7c9c-4426-a493-758838e021e2
+[2025-08-09T11:58:51.170+0000] {_universal.py:508} INFO - Request URL: 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/oauth2/v2.0/token'
+Request method: 'POST'
+Request headers:
+    'Accept': 'application/json'
+    'x-client-sku': 'REDACTED'
+    'x-client-ver': 'REDACTED'
+    'x-client-os': 'REDACTED'
+    'x-ms-lib-capability': 'REDACTED'
+    'client-request-id': 'REDACTED'
+    'x-client-current-telemetry': 'REDACTED'
+    'x-client-last-telemetry': 'REDACTED'
+    'User-Agent': 'azsdk-python-identity/1.23.1 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+A body is sent with the request
+[2025-08-09T11:58:51.285+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-store, no-cache'
+    'Pragma': 'no-cache'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'P3P': 'REDACTED'
+    'client-request-id': 'REDACTED'
+    'x-ms-request-id': '3331e8d2-7283-4909-bda2-6abe23e09400'
+    'x-ms-ests-server': 'REDACTED'
+    'x-ms-clitelem': 'REDACTED'
+    'x-ms-srs': 'REDACTED'
+    'Content-Security-Policy-Report-Only': 'REDACTED'
+    'X-XSS-Protection': 'REDACTED'
+    'Set-Cookie': 'REDACTED'
+    'Date': 'Sat, 09 Aug 2025 11:58:51 GMT'
+    'Content-Length': '1820'
+[2025-08-09T11:58:51.287+0000] {token_cache.py:204} DEBUG - event={
+    "client_id": "a2230f31-0fda-428d-8c5c-ec79e91a49f5",
+    "data": {
+        "claims": null,
+        "scope": [
+            "https://management.azure.com/.default"
+        ]
+    },
+    "environment": "login.microsoftonline.com",
+    "grant_type": "client_credentials",
+    "params": null,
+    "response": {
+        "access_token": "********",
+        "expires_in": 86399,
+        "ext_expires_in": 86399,
+        "refresh_in": 43199,
+        "token_type": "Bearer"
+    },
+    "scope": [
+        "https://management.azure.com/.default"
+    ],
+    "token_endpoint": "https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/oauth2/v2.0/token"
+}
+[2025-08-09T11:58:51.288+0000] {get_token_mixin.py:148} INFO - ClientSecretCredential.get_token_info succeeded
+[2025-08-09T11:58:51.289+0000] {_universal.py:511} INFO - Request URL: 'https://management.azure.com/subscriptions/0a94de80-6d3b-49f2-b3e9-ec5818862801/resourceGroups/buas-y2/providers/Microsoft.MachineLearningServices/workspaces/CV9-2025/models/axonrooter-finetuned/versions?api-version=REDACTED&listViewType=REDACTED'
+Request method: 'GET'
+Request headers:
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '36da27c0-7518-11f0-a283-8a6d1b22b6b9'
+    'User-Agent': 'azure-ai-ml/1.28.1 azsdk-python-mgmt-machinelearningservices/0.1.0 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+[2025-08-09T11:58:51.694+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-cache'
+    'Pragma': 'no-cache'
+    'Content-Length': '14683'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Vary': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-reads': '249'
+    'x-ms-operation-identifier': 'REDACTED'
+    'Request-Context': 'REDACTED'
+    'x-ms-response-type': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'azureml-served-by-cluster': 'REDACTED'
+    'x-request-time': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-global-reads': 'REDACTED'
+    'x-ms-request-id': '7d535fc8-c3d0-43e9-8667-a3f3cacc1948'
+    'x-ms-correlation-request-id': 'REDACTED'
+    'x-ms-routing-request-id': 'REDACTED'
+    'X-Cache': 'REDACTED'
+    'X-MSEdge-Ref': 'Ref A: 74F4EA015E04436EBC15FAE9144BFB94 Ref B: CPH011050219040 Ref C: 2025-08-09T11:58:51Z'
+    'Date': 'Sat, 09 Aug 2025 11:58:51 GMT'
+[2025-08-09T11:58:51.707+0000] {application.py:1566} DEBUG - Cache hit an AT
+[2025-08-09T11:58:51.708+0000] {telemetry.py:37} DEBUG - Generate or reuse correlation_id: e8d39762-6f0f-465a-9109-9a79a4ce3c19
+[2025-08-09T11:58:51.708+0000] {get_token_mixin.py:148} INFO - ClientSecretCredential.get_token_info succeeded
+[2025-08-09T11:58:51.709+0000] {_universal.py:511} INFO - Request URL: 'https://management.azure.com/subscriptions/0a94de80-6d3b-49f2-b3e9-ec5818862801/resourceGroups/buas-y2/providers/Microsoft.MachineLearningServices/workspaces/CV9-2025/data/bigger-segmentation-dataset-only-roots?api-version=REDACTED'
+Request method: 'GET'
+Request headers:
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '375e3074-7518-11f0-a283-8a6d1b22b6b9'
+    'User-Agent': 'azure-ai-ml/1.28.1 azsdk-python-mgmt-machinelearningservices/0.1.0 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+[2025-08-09T11:58:52.077+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-cache'
+    'Pragma': 'no-cache'
+    'Content-Length': '698'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Vary': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-reads': '249'
+    'x-ms-operation-identifier': 'REDACTED'
+    'Request-Context': 'REDACTED'
+    'x-ms-response-type': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'azureml-served-by-cluster': 'REDACTED'
+    'x-request-time': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-global-reads': 'REDACTED'
+    'x-ms-request-id': '0fe2b80e-b913-4cca-93e1-dbc2cbfec05f'
+    'x-ms-correlation-request-id': 'REDACTED'
+    'x-ms-routing-request-id': 'REDACTED'
+    'X-Cache': 'REDACTED'
+    'X-MSEdge-Ref': 'Ref A: 4EAEF0A5F933407C992FB4E6A8F16110 Ref B: CPH011050218052 Ref C: 2025-08-09T11:58:52Z'
+    'Date': 'Sat, 09 Aug 2025 11:58:51 GMT'
+[2025-08-09T11:58:52.079+0000] {_universal.py:511} INFO - Request URL: 'https://management.azure.com/subscriptions/0a94de80-6d3b-49f2-b3e9-ec5818862801/resourceGroups/buas-y2/providers/Microsoft.MachineLearningServices/workspaces/CV9-2025/data/bigger-segmentation-dataset-only-roots/versions/1?api-version=REDACTED'
+Request method: 'GET'
+Request headers:
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '37970534-7518-11f0-a283-8a6d1b22b6b9'
+    'User-Agent': 'azure-ai-ml/1.28.1 azsdk-python-mgmt-machinelearningservices/0.1.0 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+[2025-08-09T11:58:52.317+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-cache'
+    'Pragma': 'no-cache'
+    'Content-Length': '1023'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Vary': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-reads': '249'
+    'x-ms-operation-identifier': 'REDACTED'
+    'Request-Context': 'REDACTED'
+    'x-ms-response-type': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'azureml-served-by-cluster': 'REDACTED'
+    'x-request-time': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-global-reads': 'REDACTED'
+    'x-ms-request-id': '3f197591-4503-4424-89af-9cda3f52275a'
+    'x-ms-correlation-request-id': 'REDACTED'
+    'x-ms-routing-request-id': 'REDACTED'
+    'X-Cache': 'REDACTED'
+    'X-MSEdge-Ref': 'Ref A: B9524C6E071F4577B4D7606BAFD584EF Ref B: CPH011050218052 Ref C: 2025-08-09T11:58:52Z'
+    'Date': 'Sat, 09 Aug 2025 11:58:51 GMT'
+[2025-08-09T11:58:52.321+0000] {_universal.py:511} INFO - Request URL: 'https://management.azure.com/subscriptions/0a94de80-6d3b-49f2-b3e9-ec5818862801/resourceGroups/buas-y2/providers/Microsoft.MachineLearningServices/workspaces/CV9-2025/environments/my-custom-env-2/versions/1.12?api-version=REDACTED'
+Request method: 'GET'
+Request headers:
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '37bbe2c8-7518-11f0-a283-8a6d1b22b6b9'
+    'User-Agent': 'azure-ai-ml/1.28.1 azsdk-python-mgmt-machinelearningservices/0.1.0 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+[2025-08-09T11:58:52.833+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-cache'
+    'Pragma': 'no-cache'
+    'Content-Length': '1519'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Vary': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-reads': '249'
+    'x-ms-operation-identifier': 'REDACTED'
+    'Request-Context': 'REDACTED'
+    'x-ms-response-type': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'azureml-served-by-cluster': 'REDACTED'
+    'x-request-time': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-global-reads': 'REDACTED'
+    'x-ms-request-id': 'ebe68105-27e8-49a2-ab03-c9dc436bdb8d'
+    'x-ms-correlation-request-id': 'REDACTED'
+    'x-ms-routing-request-id': 'REDACTED'
+    'X-Cache': 'REDACTED'
+    'X-MSEdge-Ref': 'Ref A: D7F2C448C51A461B807E9766DE0B2AB1 Ref B: CPH011050218052 Ref C: 2025-08-09T11:58:52Z'
+    'Date': 'Sat, 09 Aug 2025 11:58:52 GMT'
+[2025-08-09T11:58:52.838+0000] {hyperparameter_tuning_dag.py:128} INFO - Using model: axonrooter-finetuned v11
+[2025-08-09T11:58:52.839+0000] {hyperparameter_tuning_dag.py:129} INFO - Using dataset: bigger-segmentation-dataset-only-roots v1
+[2025-08-09T11:58:52.840+0000] {hyperparameter_tuning_dag.py:130} INFO - Environment: my-custom-env-2 v1.12
+[2025-08-09T11:58:52.848+0000] {hyperparameter_tuning_dag.py:191} INFO - Submitting hyperparameter sweep job...
+[2025-08-09T11:58:55.613+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T11:58:55.625+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T11:58:55.644+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T11:59:00.675+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T11:59:00.682+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T11:59:00.697+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T11:59:05.729+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T11:59:05.736+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T11:59:05.750+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T11:59:10.783+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T11:59:10.791+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T11:59:10.807+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T11:59:15.840+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T11:59:15.847+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T11:59:15.861+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T11:59:20.888+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T11:59:20.895+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T11:59:20.909+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T11:59:25.941+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T11:59:25.948+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T11:59:25.963+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T11:59:30.994+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T11:59:31.002+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T11:59:31.015+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T11:59:36.047+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T11:59:36.055+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T11:59:36.070+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T11:59:41.101+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T11:59:41.108+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T11:59:41.123+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T11:59:46.155+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T11:59:46.163+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T11:59:46.176+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T11:59:51.209+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T11:59:51.216+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T11:59:51.229+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T11:59:56.259+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T11:59:56.267+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T11:59:56.279+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:00:01.312+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:00:01.320+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:00:01.334+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:00:06.366+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:00:06.375+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:00:06.390+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:00:11.421+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:00:11.429+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:00:11.443+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:00:16.474+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:00:16.481+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:00:16.494+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:00:21.523+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:00:21.531+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:00:21.544+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:00:26.575+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:00:26.582+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:00:26.596+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:00:31.627+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:00:31.635+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:00:31.647+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:00:36.679+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:00:36.687+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:00:36.703+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:00:41.733+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:00:41.741+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:00:41.755+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:00:46.787+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:00:46.794+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:00:46.808+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:00:51.837+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:00:51.844+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:00:51.857+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:00:56.888+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:00:56.896+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:00:56.911+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:01:01.942+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:01:01.949+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:01:01.963+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:01:06.994+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:01:07.003+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:01:07.019+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:01:12.050+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:01:12.058+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:01:12.071+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:01:17.102+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:01:17.110+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:01:17.125+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:01:22.156+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:01:22.165+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:01:22.182+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:01:27.212+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:01:27.220+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:01:27.233+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:01:32.264+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:01:32.272+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:01:32.284+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:01:37.317+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:01:37.324+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:01:37.337+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:01:42.368+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:01:42.375+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:01:42.390+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:01:47.422+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:01:47.431+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:01:47.445+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:01:52.475+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:01:52.483+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:01:52.497+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:01:57.528+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:01:57.535+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:01:57.548+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:02:02.578+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:02:02.586+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:02:02.600+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:02:07.630+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:02:07.637+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:02:07.652+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:02:12.683+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:02:12.690+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:02:12.705+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:02:17.736+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:02:17.743+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:02:17.758+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:02:22.788+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:02:22.796+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:02:22.812+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:02:27.843+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:02:27.850+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:02:27.865+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:02:32.897+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:02:32.904+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:02:32.919+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:02:37.949+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:02:37.958+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:02:37.973+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:02:43.004+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:02:43.012+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:02:43.025+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:02:48.056+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:02:48.065+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:02:48.081+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:02:53.111+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:02:53.118+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:02:53.133+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:02:58.163+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:02:58.171+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:02:58.186+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:03:03.216+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:03:03.224+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:03:03.238+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:03:08.270+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:03:08.277+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:03:08.291+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:03:13.322+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:03:13.329+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:03:13.343+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:03:18.376+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:03:18.384+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:03:18.399+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:03:23.429+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:03:23.436+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:03:23.450+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:03:28.482+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:03:28.490+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:03:28.505+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:03:33.537+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:03:33.544+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:03:33.559+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:03:38.590+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:03:38.597+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:03:38.611+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:03:43.641+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:03:43.649+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:03:43.663+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:03:48.693+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:03:48.702+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:03:48.717+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:03:53.748+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:03:53.755+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:03:53.770+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:03:58.801+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:03:58.809+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:03:58.823+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:04:03.854+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:04:03.861+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:04:03.875+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:04:08.907+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:04:08.915+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:04:08.930+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:04:13.960+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:04:13.967+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:04:13.982+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:04:19.013+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:04:19.021+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:04:19.037+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:04:24.068+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:04:24.075+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:04:24.087+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:04:29.119+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:04:29.126+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:04:29.139+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:04:34.172+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:04:34.180+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:04:34.196+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:04:39.228+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:04:39.235+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:04:39.248+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:04:44.279+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:04:44.286+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:04:44.301+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:04:49.332+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:04:49.339+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:04:49.353+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:04:54.382+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:04:54.389+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:04:54.403+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:04:59.435+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:04:59.442+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:04:59.457+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:05:04.488+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:05:04.496+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:05:04.511+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:05:09.542+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:05:09.550+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:05:09.565+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:05:13.427+0000] {application.py:1566} DEBUG - Cache hit an AT
+[2025-08-09T12:05:13.428+0000] {telemetry.py:37} DEBUG - Generate or reuse correlation_id: 80748cb7-78cd-46e7-bf66-994c1866a37f
+[2025-08-09T12:05:13.429+0000] {get_token_mixin.py:148} INFO - ClientSecretCredential.get_token_info succeeded
+[2025-08-09T12:05:13.430+0000] {_universal.py:511} INFO - Request URL: 'https://management.azure.com/subscriptions/0a94de80-6d3b-49f2-b3e9-ec5818862801/resourceGroups/buas-y2/providers/Microsoft.MachineLearningServices/workspaces/CV9-2025/codes/967ac898-3d6d-466b-95ab-c7b087035b63/versions?api-version=REDACTED&hash=REDACTED&hashVersion=REDACTED'
+Request method: 'GET'
+Request headers:
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '1ae3f6d0-7519-11f0-a283-8a6d1b22b6b9'
+    'User-Agent': 'azure-ai-ml/1.28.1 azsdk-python-mgmt-machinelearningservices/0.1.0 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+[2025-08-09T12:05:14.064+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-cache'
+    'Pragma': 'no-cache'
+    'Content-Length': '1190'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Vary': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-reads': '249'
+    'x-ms-operation-identifier': 'REDACTED'
+    'Request-Context': 'REDACTED'
+    'x-ms-response-type': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'azureml-served-by-cluster': 'REDACTED'
+    'x-request-time': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-global-reads': 'REDACTED'
+    'x-ms-request-id': 'cbc4e2ab-59a1-47ed-8c4c-6ac2f04f863f'
+    'x-ms-correlation-request-id': 'REDACTED'
+    'x-ms-routing-request-id': 'REDACTED'
+    'X-Cache': 'REDACTED'
+    'X-MSEdge-Ref': 'Ref A: 34B8B8296E234C0DBDFAC743033742FC Ref B: CPH011050219062 Ref C: 2025-08-09T12:05:13Z'
+    'Date': 'Sat, 09 Aug 2025 12:05:13 GMT'
+[2025-08-09T12:05:14.067+0000] {_universal.py:511} INFO - Request URL: 'https://management.azure.com/subscriptions/0a94de80-6d3b-49f2-b3e9-ec5818862801/resourceGroups/buas-y2/providers/Microsoft.MachineLearningServices/workspaces/CV9-2025/codes/3d1fcd59-0977-46e3-b415-ae183a4909ad/versions/1?api-version=REDACTED'
+Request method: 'GET'
+Request headers:
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '1b45bb86-7519-11f0-a283-8a6d1b22b6b9'
+    'User-Agent': 'azure-ai-ml/1.28.1 azsdk-python-mgmt-machinelearningservices/0.1.0 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+[2025-08-09T12:05:14.360+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-cache'
+    'Pragma': 'no-cache'
+    'Content-Length': '1069'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Vary': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-reads': '249'
+    'x-ms-operation-identifier': 'REDACTED'
+    'Request-Context': 'REDACTED'
+    'x-ms-response-type': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'azureml-served-by-cluster': 'REDACTED'
+    'x-request-time': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-global-reads': 'REDACTED'
+    'x-ms-request-id': '75a46cb7-7ef5-4b20-8caf-03defd3af596'
+    'x-ms-correlation-request-id': 'REDACTED'
+    'x-ms-routing-request-id': 'REDACTED'
+    'X-Cache': 'REDACTED'
+    'X-MSEdge-Ref': 'Ref A: 3568BAA2789043269ECB71EA6DAC701D Ref B: CPH011050219062 Ref C: 2025-08-09T12:05:14Z'
+    'Date': 'Sat, 09 Aug 2025 12:05:13 GMT'
+[2025-08-09T12:05:14.370+0000] {serialization.py:185} WARNING - pathOnCompute is not a known attribute of class <class 'azure.ai.ml._restclient.v2023_04_01_preview.models._models_py3.UriFolderJobOutput'> and will be ignored
+[2025-08-09T12:05:14.375+0000] {application.py:1566} DEBUG - Cache hit an AT
+[2025-08-09T12:05:14.376+0000] {telemetry.py:37} DEBUG - Generate or reuse correlation_id: d968d96d-35eb-442c-90d9-f8e4a8eb1705
+[2025-08-09T12:05:14.376+0000] {get_token_mixin.py:148} INFO - ClientSecretCredential.get_token_info succeeded
+[2025-08-09T12:05:14.377+0000] {_universal.py:508} INFO - Request URL: 'https://management.azure.com/subscriptions/0a94de80-6d3b-49f2-b3e9-ec5818862801/resourceGroups/buas-y2/providers/Microsoft.MachineLearningServices/workspaces/CV9-2025/jobs/witty_chayote_xyprbgntcf?api-version=REDACTED'
+Request method: 'PUT'
+Request headers:
+    'Content-Type': 'application/json'
+    'Content-Length': '2282'
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '1b74b2ec-7519-11f0-a283-8a6d1b22b6b9'
+    'User-Agent': 'azure-ai-ml/1.28.1 azsdk-python-mgmt-machinelearningservices/0.1.0 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+    'Authorization': 'REDACTED'
+A body is sent with the request
+[2025-08-09T12:05:14.597+0000] {retries.py:91} DEBUG - Running Job._fetch_from_db with retries. Try 1 of 3
+[2025-08-09T12:05:14.605+0000] {retries.py:91} DEBUG - Running Job._update_heartbeat with retries. Try 1 of 3
+[2025-08-09T12:05:14.620+0000] {job.py:214} DEBUG - [heartbeat]
+[2025-08-09T12:05:18.216+0000] {_universal.py:554} INFO - Response status: 201
+Response headers:
+    'Cache-Control': 'no-cache'
+    'Pragma': 'no-cache'
+    'Content-Length': '12739'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Location': 'REDACTED'
+    'x-ms-operation-identifier': 'REDACTED'
+    'Request-Context': 'REDACTED'
+    'x-ms-response-type': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'azureml-served-by-cluster': 'REDACTED'
+    'x-request-time': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-writes': '199'
+    'x-ms-ratelimit-remaining-subscription-global-writes': 'REDACTED'
+    'x-ms-request-id': '128c7543-5d3e-46eb-a9e2-1ecebebe36ae'
+    'x-ms-correlation-request-id': 'REDACTED'
+    'x-ms-routing-request-id': 'REDACTED'
+    'X-Cache': 'REDACTED'
+    'X-MSEdge-Ref': 'Ref A: 31EED83932D7494C80F496A4CBBBFCBA Ref B: CPH011050218054 Ref C: 2025-08-09T12:05:14Z'
+    'Date': 'Sat, 09 Aug 2025 12:05:18 GMT'
+[2025-08-09T12:05:18.695+0000] {application.py:1566} DEBUG - Cache hit an AT
+[2025-08-09T12:05:18.696+0000] {telemetry.py:37} DEBUG - Generate or reuse correlation_id: 4b980a09-1147-49d8-a85d-8d1fec7ae41a
+[2025-08-09T12:05:18.696+0000] {get_token_mixin.py:148} INFO - ClientSecretCredential.get_token succeeded
+[2025-08-09T12:05:18.699+0000] {hyperparameter_tuning_dag.py:196} INFO - Hyperparameter sweep submitted successfully!
+[2025-08-09T12:05:18.700+0000] {hyperparameter_tuning_dag.py:197} INFO - Job name: witty_chayote_xyprbgntcf
+[2025-08-09T12:05:18.700+0000] {hyperparameter_tuning_dag.py:198} INFO - Status: Running
+[2025-08-09T12:05:18.721+0000] {python.py:237} INFO - Done. Returned value was: witty_chayote_xyprbgntcf
+[2025-08-09T12:05:18.722+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-08-09T12:05:18.734+0000] {__init__.py:77} DEBUG - Lineage called with inlets: [], outlets: []
+[2025-08-09T12:05:18.752+0000] {taskinstance.py:584} DEBUG - Clearing next_method and next_kwargs.
+[2025-08-09T12:05:18.754+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=axonrooter_monthly_hyperparameter_tuning, task_id=submit_hyperparameter_sweep, run_id=manual__2025-08-06T14:33:08.743521+00:00, execution_date=20250806T143308, start_date=20250809T115850, end_date=20250809T120518
+[2025-08-09T12:05:18.754+0000] {taskinstance.py:562} DEBUG - Task Duration set to 388.22338
+[2025-08-09T12:05:18.769+0000] {cli_action_loggers.py:88} DEBUG - Calling callbacks: []
+[2025-08-09T12:05:18.810+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-08-09T12:05:18.834+0000] {dagrun.py:932} DEBUG - number of tis tasks for <DagRun axonrooter_monthly_hyperparameter_tuning @ 2025-08-06 14:33:08.743521+00:00: manual__2025-08-06T14:33:08.743521+00:00, state:running, queued_at: 2025-08-09 11:25:39.119852+00:00. externally triggered: True>: 5 task(s)
+[2025-08-09T12:05:18.835+0000] {dagrun.py:953} DEBUG - number of scheduleable tasks for <DagRun axonrooter_monthly_hyperparameter_tuning @ 2025-08-06 14:33:08.743521+00:00: manual__2025-08-06T14:33:08.743521+00:00, state:running, queued_at: 2025-08-09 11:25:39.119852+00:00. externally triggered: True>: 4 task(s)
+[2025-08-09T12:05:18.837+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'wait_for_sweep_completion'}
+[2025-08-09T12:05:18.838+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters manual__2025-08-06T14:33:08.743521+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'wait_for_sweep_completion'}
+[2025-08-09T12:05:18.839+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-09T12:05:18.839+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-09T12:05:18.841+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-09T12:05:18.841+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-09T12:05:18.842+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Ready To Reschedule' PASSED: True, Task is not in reschedule mode.
+[2025-08-09T12:05:18.843+0000] {taskinstance.py:2076} DEBUG - Dependencies all met for dep_context=None ti=<TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion manual__2025-08-06T14:33:08.743521+00:00 [None]>
+[2025-08-09T12:05:18.844+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'extract_best_hyperparameters'}
+[2025-08-09T12:05:18.844+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations manual__2025-08-06T14:33:08.743521+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'extract_best_hyperparameters'}
+[2025-08-09T12:05:18.845+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-09T12:05:18.846+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-09T12:05:18.847+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'generate_visualizations'}
+[2025-08-09T12:05:18.847+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion manual__2025-08-06T14:33:08.743521+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'generate_visualizations'}
+[2025-08-09T12:05:18.848+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-09T12:05:18.849+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-09T12:05:18.860+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-08-09T12:05:18.862+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

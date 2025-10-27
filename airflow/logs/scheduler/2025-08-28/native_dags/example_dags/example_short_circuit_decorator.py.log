@@ -1,0 +1,60 @@
+[2025-08-28T10:10:45.358+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.357+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59465)
+[2025-08-28T10:10:45.372+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.372+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59465
+[2025-08-28T10:10:45.382+0000] {processor.py:161} INFO - Started process (PID=59465) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:10:45.389+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2025-08-28T10:10:45.398+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.398+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:10:45.408+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.408+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:10:45.421+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.421+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_short_circuit_decorator>
+[2025-08-28T10:10:45.424+0000] {processor.py:840} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:10:45.426+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.426+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:10:45.429+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.429+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:10:45.444+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.444+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_short_circuit_decorator) changed
+[2025-08-28T10:10:45.458+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.458+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_short_circuit_decorator) is unchanged. Skipping writing to DB
+[2025-08-28T10:10:45.461+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.461+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:10:45.482+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:45.481+0000] {dag.py:3954} INFO - Setting next_dagrun for example_short_circuit_decorator to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:10:45.499+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.143 seconds
+[2025-08-28T10:11:17.015+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:17.014+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59530)
+[2025-08-28T10:11:17.022+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:17.022+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59530
+[2025-08-28T10:11:17.039+0000] {processor.py:161} INFO - Started process (PID=59530) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:11:17.044+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2025-08-28T10:11:17.049+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:17.048+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:11:17.061+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:17.061+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:11:17.096+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:17.094+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_short_circuit_decorator>
+[2025-08-28T10:11:17.103+0000] {processor.py:840} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:11:17.111+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:17.110+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:17.117+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:17.116+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:17.151+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:17.150+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_short_circuit_decorator) changed
+[2025-08-28T10:11:17.190+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:17.189+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_short_circuit_decorator) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:17.200+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:17.199+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:17.266+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:17.265+0000] {dag.py:3954} INFO - Setting next_dagrun for example_short_circuit_decorator to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:11:17.334+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.321 seconds
+[2025-08-28T10:11:47.854+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.852+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59595)
+[2025-08-28T10:11:47.859+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.859+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59595
+[2025-08-28T10:11:47.878+0000] {processor.py:161} INFO - Started process (PID=59595) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:11:47.884+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2025-08-28T10:11:47.891+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.891+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:11:47.898+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.898+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:11:47.926+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.925+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_short_circuit_decorator>
+[2025-08-28T10:11:47.931+0000] {processor.py:840} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:11:47.937+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.937+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:47.941+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.941+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:47.973+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:47.973+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_short_circuit_decorator) changed
+[2025-08-28T10:11:48.007+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:48.006+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_short_circuit_decorator) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:48.010+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:48.010+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:48.069+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:48.069+0000] {dag.py:3954} INFO - Setting next_dagrun for example_short_circuit_decorator to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:11:48.129+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.277 seconds
+[2025-08-28T10:12:18.453+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.451+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59661)
+[2025-08-28T10:12:18.457+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.457+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59661
+[2025-08-28T10:12:18.473+0000] {processor.py:161} INFO - Started process (PID=59661) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:12:18.476+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2025-08-28T10:12:18.479+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.478+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:12:18.482+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.482+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:12:18.508+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.507+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_short_circuit_decorator>
+[2025-08-28T10:12:18.511+0000] {processor.py:840} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-08-28T10:12:18.514+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.514+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:12:18.516+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.515+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:12:18.540+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.539+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_short_circuit_decorator) changed
+[2025-08-28T10:12:18.578+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.577+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_short_circuit_decorator) is unchanged. Skipping writing to DB
+[2025-08-28T10:12:18.580+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.579+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:12:18.631+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:18.630+0000] {dag.py:3954} INFO - Setting next_dagrun for example_short_circuit_decorator to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:12:18.694+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.243 seconds

@@ -1,0 +1,57 @@
+[2025-08-28T10:10:56.161+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.159+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59490)
+[2025-08-28T10:10:56.168+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.167+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59490
+[2025-08-28T10:10:56.187+0000] {processor.py:161} INFO - Started process (PID=59490) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-08-28T10:10:56.193+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-08-28T10:10:56.199+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.198+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-08-28T10:10:56.205+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.204+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-08-28T10:10:56.233+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.231+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_xcom_args>
+[2025-08-28T10:10:56.238+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.237+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_xcom_args_with_operators>
+[2025-08-28T10:10:56.242+0000] {processor.py:840} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-08-28T10:10:56.249+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.248+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:10:56.253+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.252+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:10:56.281+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.281+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_xcom_args) changed
+[2025-08-28T10:10:56.307+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.306+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_xcom_args) is unchanged. Skipping writing to DB
+[2025-08-28T10:10:56.313+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.312+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_xcom_args_with_operators) changed
+[2025-08-28T10:10:56.327+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.326+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_xcom_args_with_operators) is unchanged. Skipping writing to DB
+[2025-08-28T10:10:56.335+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.334+0000] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-08-28T10:10:56.372+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.371+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-08-28T10:10:56.385+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:56.384+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-08-28T10:10:56.433+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py took 0.274 seconds
+[2025-08-28T10:11:26.924+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.922+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59556)
+[2025-08-28T10:11:26.927+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.926+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59556
+[2025-08-28T10:11:26.943+0000] {processor.py:161} INFO - Started process (PID=59556) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-08-28T10:11:26.946+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-08-28T10:11:26.948+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.947+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-08-28T10:11:26.951+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.951+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-08-28T10:11:26.973+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.970+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_xcom_args_with_operators>
+[2025-08-28T10:11:26.975+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.974+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_xcom_args>
+[2025-08-28T10:11:26.976+0000] {processor.py:840} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-08-28T10:11:26.981+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.980+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:26.982+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.982+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:27.009+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.008+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_xcom_args_with_operators) changed
+[2025-08-28T10:11:27.031+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.031+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_xcom_args_with_operators) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:27.036+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.035+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_xcom_args) changed
+[2025-08-28T10:11:27.045+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.044+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_xcom_args) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:27.047+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.047+0000] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-08-28T10:11:27.080+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.079+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-08-28T10:11:27.089+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:27.089+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-08-28T10:11:27.134+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py took 0.212 seconds
+[2025-08-28T10:11:59.854+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.852+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59622)
+[2025-08-28T10:11:59.857+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.857+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59622
+[2025-08-28T10:11:59.873+0000] {processor.py:161} INFO - Started process (PID=59622) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-08-28T10:11:59.877+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-08-28T10:11:59.880+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.880+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-08-28T10:11:59.885+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.884+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-08-28T10:11:59.906+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.904+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_xcom_args_with_operators>
+[2025-08-28T10:11:59.911+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.910+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_xcom_args>
+[2025-08-28T10:11:59.912+0000] {processor.py:840} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-08-28T10:11:59.916+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.915+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:59.918+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.917+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:59.944+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.943+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_xcom_args_with_operators) changed
+[2025-08-28T10:11:59.967+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.967+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_xcom_args_with_operators) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:59.972+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.971+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_xcom_args) changed
+[2025-08-28T10:11:59.981+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.980+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_xcom_args) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:59.984+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.984+0000] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-08-28T10:12:00.020+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:00.019+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-08-28T10:12:00.034+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:00.034+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-08-28T10:12:00.081+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcomargs.py took 0.230 seconds

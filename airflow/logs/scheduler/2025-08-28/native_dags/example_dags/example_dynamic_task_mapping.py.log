@@ -1,0 +1,45 @@
+[2025-08-28T10:10:57.688+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.687+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59497)
+[2025-08-28T10:10:57.692+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.692+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59497
+[2025-08-28T10:10:57.712+0000] {processor.py:161} INFO - Started process (PID=59497) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-08-28T10:10:57.714+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-08-28T10:10:57.717+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.716+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-08-28T10:10:57.721+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.721+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-08-28T10:10:57.742+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.741+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_dynamic_task_mapping>
+[2025-08-28T10:10:57.744+0000] {processor.py:840} INFO - DAG(s) 'example_dynamic_task_mapping' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-08-28T10:10:57.749+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.749+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:10:57.752+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.752+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:10:57.780+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.780+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_dynamic_task_mapping) changed
+[2025-08-28T10:10:57.805+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.804+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_dynamic_task_mapping) is unchanged. Skipping writing to DB
+[2025-08-28T10:10:57.808+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.807+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:10:57.864+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.864+0000] {dag.py:3954} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04 00:00:00+00:00, run_after=2022-03-05 00:00:00+00:00
+[2025-08-28T10:10:57.921+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.235 seconds
+[2025-08-28T10:11:28.523+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.521+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59563)
+[2025-08-28T10:11:28.526+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.525+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59563
+[2025-08-28T10:11:28.542+0000] {processor.py:161} INFO - Started process (PID=59563) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-08-28T10:11:28.544+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-08-28T10:11:28.546+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.546+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-08-28T10:11:28.549+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.549+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-08-28T10:11:28.566+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.565+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_dynamic_task_mapping>
+[2025-08-28T10:11:28.567+0000] {processor.py:840} INFO - DAG(s) 'example_dynamic_task_mapping' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-08-28T10:11:28.571+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.571+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:28.573+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.572+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:28.599+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.598+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_dynamic_task_mapping) changed
+[2025-08-28T10:11:28.620+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.620+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_dynamic_task_mapping) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:28.622+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.622+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:28.682+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.682+0000] {dag.py:3954} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04 00:00:00+00:00, run_after=2022-03-05 00:00:00+00:00
+[2025-08-28T10:11:28.731+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.210 seconds
+[2025-08-28T10:12:01.913+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.911+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59629)
+[2025-08-28T10:12:01.917+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.917+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59629
+[2025-08-28T10:12:01.934+0000] {processor.py:161} INFO - Started process (PID=59629) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-08-28T10:12:01.938+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-08-28T10:12:01.942+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.942+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-08-28T10:12:01.948+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.948+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-08-28T10:12:01.968+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.967+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_dynamic_task_mapping>
+[2025-08-28T10:12:01.972+0000] {processor.py:840} INFO - DAG(s) 'example_dynamic_task_mapping' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-08-28T10:12:01.978+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.977+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:12:01.981+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.981+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:12:02.011+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:02.010+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_dynamic_task_mapping) changed
+[2025-08-28T10:12:02.034+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:02.033+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_dynamic_task_mapping) is unchanged. Skipping writing to DB
+[2025-08-28T10:12:02.039+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:02.038+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:12:02.106+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:02.106+0000] {dag.py:3954} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04 00:00:00+00:00, run_after=2022-03-05 00:00:00+00:00
+[2025-08-28T10:12:02.165+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.254 seconds

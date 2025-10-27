@@ -1,0 +1,87 @@
+[2025-08-28T01:22:47.583+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.582+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59452)
+[2025-08-28T01:22:47.588+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.588+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59452
+[2025-08-28T01:22:47.605+0000] {processor.py:161} INFO - Started process (PID=59452) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T01:22:47.607+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-08-28T01:22:47.610+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.610+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T01:22:47.615+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.615+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T01:22:47.651+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.650+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_params_trigger_ui>
+[2025-08-28T01:22:47.652+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T01:22:47.656+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.656+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T01:22:47.658+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.657+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T01:22:47.684+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.683+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_params_trigger_ui) changed
+[2025-08-28T01:22:47.699+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.698+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T01:22:47.713+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.712+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T01:22:47.730+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.730+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T01:22:47.750+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.750+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T01:22:47.763+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.762+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T01:22:47.775+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.775+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T01:22:47.793+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.792+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_params_trigger_ui) is unchanged. Skipping writing to DB
+[2025-08-28T01:22:47.795+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.794+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T01:22:47.823+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.822+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-08-28T08:18:31.826+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.337 seconds
+[2025-08-28T10:11:13.150+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.148+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59524)
+[2025-08-28T10:11:13.153+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.153+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59524
+[2025-08-28T10:11:13.170+0000] {processor.py:161} INFO - Started process (PID=59524) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T10:11:13.172+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-08-28T10:11:13.175+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.175+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T10:11:13.182+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.181+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T10:11:13.229+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.228+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_params_trigger_ui>
+[2025-08-28T10:11:13.230+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T10:11:13.235+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.234+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:13.242+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.242+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:13.273+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.272+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_params_trigger_ui) changed
+[2025-08-28T10:11:13.294+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.293+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:13.310+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.310+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:13.326+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.325+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:13.342+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.341+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:13.361+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.360+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:13.377+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.377+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:13.402+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.401+0000] {serialized_dag.py:180} DEBUG - Writing Serialized DAG: example_params_trigger_ui to the DB
+[2025-08-28T10:11:13.413+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.412+0000] {serialized_dag.py:182} DEBUG - DAG: example_params_trigger_ui written to the DB
+[2025-08-28T10:11:13.415+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.415+0000] {dagbag.py:701} DEBUG - Syncing DAG permissions: example_params_trigger_ui to the DB
+[2025-08-28T10:11:13.612+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.611+0000] {override.py:1090} DEBUG - Not syncing DAG-level permissions for DAG 'DAG:example_params_trigger_ui' as access control is unset.
+[2025-08-28T10:11:13.617+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.616+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:13.646+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.645+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-08-28T10:11:13.704+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.556 seconds
+[2025-08-28T10:11:44.592+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.591+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59589)
+[2025-08-28T10:11:44.595+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.594+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59589
+[2025-08-28T10:11:44.611+0000] {processor.py:161} INFO - Started process (PID=59589) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T10:11:44.614+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-08-28T10:11:44.617+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.617+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T10:11:44.622+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.621+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T10:11:44.665+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.664+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_params_trigger_ui>
+[2025-08-28T10:11:44.670+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T10:11:44.677+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.676+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:44.682+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.682+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:44.716+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.716+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_params_trigger_ui) changed
+[2025-08-28T10:11:44.736+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.735+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:44.757+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.756+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:44.773+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.773+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:44.789+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.788+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:44.804+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.803+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:44.820+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.819+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:11:44.846+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.845+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_params_trigger_ui) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:44.848+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.848+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:44.883+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:44.882+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-08-28T10:11:44.935+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.345 seconds
+[2025-08-28T10:12:16.666+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.665+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59655)
+[2025-08-28T10:12:16.670+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.669+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59655
+[2025-08-28T10:12:16.686+0000] {processor.py:161} INFO - Started process (PID=59655) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T10:12:16.690+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-08-28T10:12:16.694+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.694+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T10:12:16.698+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.697+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T10:12:16.745+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.744+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_params_trigger_ui>
+[2025-08-28T10:12:16.748+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-08-28T10:12:16.752+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.752+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:12:16.757+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.757+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:12:16.790+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.790+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_params_trigger_ui) changed
+[2025-08-28T10:12:16.809+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.808+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:12:16.828+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.827+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:12:16.841+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.841+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:12:16.857+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.857+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:12:16.875+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.874+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:12:16.894+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.894+0000] {serialized_objects.py:624} DEBUG - Cast type <class 'airflow.models.param.ParamsDict'> to str in serialization.
+[2025-08-28T10:12:16.920+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.919+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_params_trigger_ui) is unchanged. Skipping writing to DB
+[2025-08-28T10:12:16.922+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.922+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:12:16.959+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.958+0000] {dag.py:3954} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-08-28T10:12:17.016+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.351 seconds

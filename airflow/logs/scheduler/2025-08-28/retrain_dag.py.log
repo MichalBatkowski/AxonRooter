@@ -1,0 +1,71 @@
+[2025-08-28T01:22:45.422+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:45.420+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59445)
+[2025-08-28T01:22:45.426+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:45.425+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59445
+[2025-08-28T01:22:45.440+0000] {processor.py:161} INFO - Started process (PID=59445) to work on /opt/airflow/dags/retrain_dag.py
+[2025-08-28T01:22:45.443+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_dag.py for tasks to queue
+[2025-08-28T01:22:45.446+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:45.445+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_dag.py
+[2025-08-28T01:22:45.476+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:45.475+0000] {dagbag.py:337} DEBUG - Importing /opt/airflow/dags/retrain_dag.py
+[2025-08-28T01:22:47.240+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:47.240+0000] {_azure_environments.py:111} DEBUG - Using the default cloud configuration: 'AzureCloud'.
+[2025-08-28T08:18:35.710+0000] {logging_mixin.py:188} INFO - [2025-08-28T08:18:35.709+0000] {_azure_environments.py:111} DEBUG - Using the default cloud configuration: 'AzureCloud'.
+[2025-08-28T08:18:35.812+0000] {logging_mixin.py:188} INFO - [2025-08-28T08:18:35.812+0000] {_azure_environments.py:111} DEBUG - Using the default cloud configuration: 'AzureCloud'.
+[2025-08-28T08:18:36.445+0000] {logging_mixin.py:188} INFO - [2025-08-28T08:18:36.445+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T08:18:36.478+0000] {logging_mixin.py:188} INFO - [2025-08-28T08:18:36.478+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T08:18:36.501+0000] {logging_mixin.py:188} INFO - [2025-08-28T08:18:36.501+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: axonrooter_weekly_retraining>
+[2025-08-28T08:18:36.539+0000] {processor.py:840} INFO - DAG(s) 'axonrooter_weekly_retraining' retrieved from /opt/airflow/dags/retrain_dag.py
+[2025-08-28T08:18:36.570+0000] {logging_mixin.py:188} INFO - [2025-08-28T08:18:36.570+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T08:18:36.597+0000] {logging_mixin.py:188} INFO - [2025-08-28T08:18:36.597+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T08:18:36.639+0000] {logging_mixin.py:188} INFO - [2025-08-28T08:18:36.638+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (axonrooter_weekly_retraining) changed
+[2025-08-28T08:18:36.669+0000] {logging_mixin.py:188} INFO - [2025-08-28T08:18:36.669+0000] {serialized_dag.py:180} DEBUG - Writing Serialized DAG: axonrooter_weekly_retraining to the DB
+[2025-08-28T08:18:36.689+0000] {logging_mixin.py:188} INFO - [2025-08-28T08:18:36.689+0000] {serialized_dag.py:182} DEBUG - DAG: axonrooter_weekly_retraining written to the DB
+[2025-08-28T08:18:36.746+0000] {logging_mixin.py:188} INFO - [2025-08-28T08:18:36.746+0000] {dagbag.py:701} DEBUG - Syncing DAG permissions: axonrooter_weekly_retraining to the DB
+[2025-08-28T08:18:36.967+0000] {logging_mixin.py:188} INFO - [2025-08-28T08:18:36.966+0000] {override.py:1090} DEBUG - Not syncing DAG-level permissions for DAG 'DAG:axonrooter_weekly_retraining' as access control is unset.
+[2025-08-28T08:18:37.018+0000] {logging_mixin.py:188} INFO - [2025-08-28T08:18:37.017+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:10:36.490+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:36.489+0000] {dag.py:3954} INFO - Setting next_dagrun for axonrooter_weekly_retraining to 2025-08-17 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-08-28T10:10:36.890+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_dag.py took 8.231 seconds
+[2025-08-28T10:11:13.088+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.086+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59523)
+[2025-08-28T10:11:13.094+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.093+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59523
+[2025-08-28T10:11:13.112+0000] {processor.py:161} INFO - Started process (PID=59523) to work on /opt/airflow/dags/retrain_dag.py
+[2025-08-28T10:11:13.119+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_dag.py for tasks to queue
+[2025-08-28T10:11:13.125+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.124+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_dag.py
+[2025-08-28T10:11:13.165+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:13.164+0000] {dagbag.py:337} DEBUG - Importing /opt/airflow/dags/retrain_dag.py
+[2025-08-28T10:11:15.494+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.494+0000] {_azure_environments.py:111} DEBUG - Using the default cloud configuration: 'AzureCloud'.
+[2025-08-28T10:11:19.501+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:19.501+0000] {_azure_environments.py:111} DEBUG - Using the default cloud configuration: 'AzureCloud'.
+[2025-08-28T10:11:19.504+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:19.504+0000] {_azure_environments.py:111} DEBUG - Using the default cloud configuration: 'AzureCloud'.
+[2025-08-28T10:11:20.573+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:20.572+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:11:20.581+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:20.581+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:11:20.585+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:20.584+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: axonrooter_weekly_retraining>
+[2025-08-28T10:11:20.587+0000] {processor.py:840} INFO - DAG(s) 'axonrooter_weekly_retraining' retrieved from /opt/airflow/dags/retrain_dag.py
+[2025-08-28T10:11:20.594+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:20.593+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:20.598+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:20.597+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:20.623+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:20.623+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:20.682+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:20.681+0000] {dag.py:3954} INFO - Setting next_dagrun for axonrooter_weekly_retraining to 2025-08-17 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-08-28T10:11:20.744+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_dag.py took 7.659 seconds
+[2025-08-28T10:11:51.107+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:51.105+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59598)
+[2025-08-28T10:11:51.111+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:51.110+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59598
+[2025-08-28T10:11:51.131+0000] {processor.py:161} INFO - Started process (PID=59598) to work on /opt/airflow/dags/retrain_dag.py
+[2025-08-28T10:11:51.134+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_dag.py for tasks to queue
+[2025-08-28T10:11:51.137+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:51.136+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_dag.py
+[2025-08-28T10:11:51.200+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:51.200+0000] {dagbag.py:337} DEBUG - Importing /opt/airflow/dags/retrain_dag.py
+[2025-08-28T10:11:53.050+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:53.049+0000] {_azure_environments.py:111} DEBUG - Using the default cloud configuration: 'AzureCloud'.
+[2025-08-28T10:11:55.725+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:55.724+0000] {_azure_environments.py:111} DEBUG - Using the default cloud configuration: 'AzureCloud'.
+[2025-08-28T10:11:55.729+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:55.728+0000] {_azure_environments.py:111} DEBUG - Using the default cloud configuration: 'AzureCloud'.
+[2025-08-28T10:11:56.687+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:56.687+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:11:56.699+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:56.699+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:11:56.707+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:56.705+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: axonrooter_weekly_retraining>
+[2025-08-28T10:11:56.712+0000] {processor.py:840} INFO - DAG(s) 'axonrooter_weekly_retraining' retrieved from /opt/airflow/dags/retrain_dag.py
+[2025-08-28T10:11:56.718+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:56.717+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:56.721+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:56.720+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:56.752+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:56.751+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (axonrooter_weekly_retraining) changed
+[2025-08-28T10:11:56.773+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:56.772+0000] {serialized_dag.py:180} DEBUG - Writing Serialized DAG: axonrooter_weekly_retraining to the DB
+[2025-08-28T10:11:56.785+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:56.785+0000] {serialized_dag.py:182} DEBUG - DAG: axonrooter_weekly_retraining written to the DB
+[2025-08-28T10:11:56.789+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:56.788+0000] {dagbag.py:701} DEBUG - Syncing DAG permissions: axonrooter_weekly_retraining to the DB
+[2025-08-28T10:11:56.959+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:56.959+0000] {override.py:1090} DEBUG - Not syncing DAG-level permissions for DAG 'DAG:axonrooter_weekly_retraining' as access control is unset.
+[2025-08-28T10:11:56.968+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:56.967+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:57.018+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:57.017+0000] {dag.py:3954} INFO - Setting next_dagrun for axonrooter_weekly_retraining to 2025-08-17 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-08-28T10:11:57.077+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_dag.py took 5.973 seconds
+[2025-08-28T10:12:27.499+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:27.497+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59674)
+[2025-08-28T10:12:27.505+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:27.505+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59674
+[2025-08-28T10:12:27.529+0000] {processor.py:161} INFO - Started process (PID=59674) to work on /opt/airflow/dags/retrain_dag.py
+[2025-08-28T10:12:27.532+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_dag.py for tasks to queue
+[2025-08-28T10:12:27.540+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:27.539+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_dag.py
+[2025-08-28T10:12:27.576+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:27.575+0000] {dagbag.py:337} DEBUG - Importing /opt/airflow/dags/retrain_dag.py
+[2025-08-28T10:12:29.923+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:29.923+0000] {_azure_environments.py:111} DEBUG - Using the default cloud configuration: 'AzureCloud'.

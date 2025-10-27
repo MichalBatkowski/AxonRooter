@@ -1,0 +1,60 @@
+[2025-08-28T01:22:46.767+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.766+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59450)
+[2025-08-28T01:22:46.774+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.774+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59450
+[2025-08-28T01:22:46.792+0000] {processor.py:161} INFO - Started process (PID=59450) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T01:22:46.795+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py for tasks to queue
+[2025-08-28T01:22:46.798+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.797+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T01:22:46.805+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.805+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T01:22:46.844+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.843+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_task_group_decorator>
+[2025-08-28T01:22:46.851+0000] {processor.py:840} INFO - DAG(s) 'example_task_group_decorator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T01:22:46.856+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.855+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T01:22:46.858+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.857+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T01:22:46.882+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.882+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_task_group_decorator) changed
+[2025-08-28T01:22:46.932+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.932+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_task_group_decorator) is unchanged. Skipping writing to DB
+[2025-08-28T01:22:46.934+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.934+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T01:22:46.986+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.985+0000] {dag.py:3954} INFO - Setting next_dagrun for example_task_group_decorator to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T01:22:47.039+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py took 0.274 seconds
+[2025-08-28T10:11:06.413+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.411+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59515)
+[2025-08-28T10:11:06.416+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.415+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59515
+[2025-08-28T10:11:06.435+0000] {processor.py:161} INFO - Started process (PID=59515) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T10:11:06.438+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py for tasks to queue
+[2025-08-28T10:11:06.442+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.441+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T10:11:06.445+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.445+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T10:11:06.484+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.483+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_task_group_decorator>
+[2025-08-28T10:11:06.486+0000] {processor.py:840} INFO - DAG(s) 'example_task_group_decorator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T10:11:06.490+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.489+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:06.491+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.491+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:06.519+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.518+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_task_group_decorator) changed
+[2025-08-28T10:11:06.562+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.561+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_task_group_decorator) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:06.564+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.563+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:06.625+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.625+0000] {dag.py:3954} INFO - Setting next_dagrun for example_task_group_decorator to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:11:06.675+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py took 0.264 seconds
+[2025-08-28T10:11:43.772+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.770+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59587)
+[2025-08-28T10:11:43.776+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.776+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59587
+[2025-08-28T10:11:43.793+0000] {processor.py:161} INFO - Started process (PID=59587) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T10:11:43.796+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py for tasks to queue
+[2025-08-28T10:11:43.799+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.799+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T10:11:43.803+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.803+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T10:11:43.846+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.845+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_task_group_decorator>
+[2025-08-28T10:11:43.848+0000] {processor.py:840} INFO - DAG(s) 'example_task_group_decorator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T10:11:43.855+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.854+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:43.859+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.858+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:43.893+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.892+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_task_group_decorator) changed
+[2025-08-28T10:11:43.938+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.938+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_task_group_decorator) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:43.941+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.941+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:43.999+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.999+0000] {dag.py:3954} INFO - Setting next_dagrun for example_task_group_decorator to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:11:44.062+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py took 0.292 seconds
+[2025-08-28T10:12:16.290+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.288+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59653)
+[2025-08-28T10:12:16.294+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.293+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59653
+[2025-08-28T10:12:16.314+0000] {processor.py:161} INFO - Started process (PID=59653) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T10:12:16.317+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py for tasks to queue
+[2025-08-28T10:12:16.319+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.319+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T10:12:16.324+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.323+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T10:12:16.366+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.365+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_task_group_decorator>
+[2025-08-28T10:12:16.370+0000] {processor.py:840} INFO - DAG(s) 'example_task_group_decorator' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py
+[2025-08-28T10:12:16.375+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.375+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:12:16.376+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.376+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:12:16.406+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.405+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_task_group_decorator) changed
+[2025-08-28T10:12:16.444+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.443+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_task_group_decorator) is unchanged. Skipping writing to DB
+[2025-08-28T10:12:16.447+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.446+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:12:16.506+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.506+0000] {dag.py:3954} INFO - Setting next_dagrun for example_task_group_decorator to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:12:16.559+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_task_group_decorator.py took 0.270 seconds

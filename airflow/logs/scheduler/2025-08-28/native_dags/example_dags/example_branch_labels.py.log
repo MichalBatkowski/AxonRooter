@@ -1,0 +1,68 @@
+[2025-08-28T10:10:44.302+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.301+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59462)
+[2025-08-28T10:10:44.318+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.317+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59462
+[2025-08-28T10:10:44.344+0000] {processor.py:161} INFO - Started process (PID=59462) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:10:44.360+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-08-28T10:10:44.382+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.381+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:10:44.406+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.406+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:10:44.429+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.428+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:10:44.445+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.444+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:10:44.461+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.457+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_branch_labels>
+[2025-08-28T10:10:44.473+0000] {processor.py:840} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:10:44.483+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.483+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:10:44.493+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.492+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:10:44.528+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.528+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_branch_labels) changed
+[2025-08-28T10:10:44.564+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.564+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_branch_labels) is unchanged. Skipping writing to DB
+[2025-08-28T10:10:44.570+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.569+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:10:44.623+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.623+0000] {dag.py:3954} INFO - Setting next_dagrun for example_branch_labels to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:10:44.682+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py took 0.381 seconds
+[2025-08-28T10:11:15.120+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.118+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59527)
+[2025-08-28T10:11:15.130+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.129+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59527
+[2025-08-28T10:11:15.156+0000] {processor.py:161} INFO - Started process (PID=59527) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:11:15.166+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-08-28T10:11:15.177+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.176+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:11:15.188+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.187+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:11:15.203+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.202+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:11:15.225+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.225+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:11:15.240+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.236+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_branch_labels>
+[2025-08-28T10:11:15.253+0000] {processor.py:840} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:11:15.270+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.269+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:15.284+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.283+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:15.352+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.350+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_branch_labels) changed
+[2025-08-28T10:11:15.407+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.406+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_branch_labels) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:15.422+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.421+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:15.514+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.514+0000] {dag.py:3954} INFO - Setting next_dagrun for example_branch_labels to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:11:15.594+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py took 0.476 seconds
+[2025-08-28T10:11:46.255+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.253+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59592)
+[2025-08-28T10:11:46.259+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.258+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59592
+[2025-08-28T10:11:46.280+0000] {processor.py:161} INFO - Started process (PID=59592) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:11:46.282+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-08-28T10:11:46.287+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.286+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:11:46.292+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.291+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:11:46.301+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.300+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:11:46.315+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.314+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:11:46.323+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.319+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_branch_labels>
+[2025-08-28T10:11:46.325+0000] {processor.py:840} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:11:46.330+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.330+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:46.333+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.332+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:46.367+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.367+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_branch_labels) changed
+[2025-08-28T10:11:46.394+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.393+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_branch_labels) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:46.396+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.395+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:46.451+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.451+0000] {dag.py:3954} INFO - Setting next_dagrun for example_branch_labels to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:11:46.515+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py took 0.263 seconds
+[2025-08-28T10:12:17.194+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.194+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59658)
+[2025-08-28T10:12:17.196+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.196+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59658
+[2025-08-28T10:12:17.202+0000] {processor.py:161} INFO - Started process (PID=59658) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:12:17.203+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-08-28T10:12:17.205+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.205+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:12:17.207+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.207+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:12:17.210+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.210+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:12:17.215+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.214+0000] {GetText.py:65} DEBUG - /home/airflow/.local/lib/python3.10/site-packages/cron_descriptor/locale/en_US.mo Loaded
+[2025-08-28T10:12:17.217+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.216+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_branch_labels>
+[2025-08-28T10:12:17.218+0000] {processor.py:840} INFO - DAG(s) 'example_branch_labels' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-08-28T10:12:17.219+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.219+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:12:17.221+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.221+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:12:17.231+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.231+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_branch_labels) changed
+[2025-08-28T10:12:17.241+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.241+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_branch_labels) is unchanged. Skipping writing to DB
+[2025-08-28T10:12:17.245+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.244+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:12:17.266+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.266+0000] {dag.py:3954} INFO - Setting next_dagrun for example_branch_labels to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:12:17.283+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py took 0.089 seconds

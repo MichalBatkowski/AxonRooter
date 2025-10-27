@@ -1,0 +1,60 @@
+[2025-08-28T10:10:44.331+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.330+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59463)
+[2025-08-28T10:10:44.342+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.341+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59463
+[2025-08-28T10:10:44.362+0000] {processor.py:161} INFO - Started process (PID=59463) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:10:44.381+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py for tasks to queue
+[2025-08-28T10:10:44.405+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.405+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:10:44.425+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.425+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:10:44.450+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.449+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: latest_only_with_trigger>
+[2025-08-28T10:10:44.463+0000] {processor.py:840} INFO - DAG(s) 'latest_only_with_trigger' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:10:44.475+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.474+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:10:44.481+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.481+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:10:44.511+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.510+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (latest_only_with_trigger) changed
+[2025-08-28T10:10:44.542+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.541+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (latest_only_with_trigger) is unchanged. Skipping writing to DB
+[2025-08-28T10:10:44.550+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.550+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:10:44.608+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:44.608+0000] {dag.py:3954} INFO - Setting next_dagrun for latest_only_with_trigger to 2025-08-28 04:00:00+00:00, run_after=2025-08-28 08:00:00+00:00
+[2025-08-28T10:10:44.663+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py took 0.334 seconds
+[2025-08-28T10:11:15.925+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.923+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59528)
+[2025-08-28T10:11:15.937+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.936+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59528
+[2025-08-28T10:11:15.960+0000] {processor.py:161} INFO - Started process (PID=59528) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:11:15.970+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py for tasks to queue
+[2025-08-28T10:11:15.985+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.984+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:11:15.994+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:15.993+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:11:16.025+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.022+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: latest_only_with_trigger>
+[2025-08-28T10:11:16.033+0000] {processor.py:840} INFO - DAG(s) 'latest_only_with_trigger' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:11:16.047+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.046+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:16.056+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.054+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:16.095+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.094+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (latest_only_with_trigger) changed
+[2025-08-28T10:11:16.128+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.128+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (latest_only_with_trigger) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:16.135+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.134+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:16.207+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:16.206+0000] {dag.py:3954} INFO - Setting next_dagrun for latest_only_with_trigger to 2025-08-28 04:00:00+00:00, run_after=2025-08-28 08:00:00+00:00
+[2025-08-28T10:11:16.277+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py took 0.355 seconds
+[2025-08-28T10:11:46.773+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.771+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59593)
+[2025-08-28T10:11:46.781+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.780+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59593
+[2025-08-28T10:11:46.807+0000] {processor.py:161} INFO - Started process (PID=59593) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:11:46.811+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py for tasks to queue
+[2025-08-28T10:11:46.816+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.816+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:11:46.822+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.822+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:11:46.847+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.846+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: latest_only_with_trigger>
+[2025-08-28T10:11:46.849+0000] {processor.py:840} INFO - DAG(s) 'latest_only_with_trigger' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:11:46.855+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.855+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:46.857+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.856+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:46.887+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.887+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (latest_only_with_trigger) changed
+[2025-08-28T10:11:46.914+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.913+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (latest_only_with_trigger) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:46.917+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.917+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:46.977+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:46.976+0000] {dag.py:3954} INFO - Setting next_dagrun for latest_only_with_trigger to 2025-08-28 04:00:00+00:00, run_after=2025-08-28 08:00:00+00:00
+[2025-08-28T10:11:47.038+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py took 0.268 seconds
+[2025-08-28T10:12:17.247+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.246+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59659)
+[2025-08-28T10:12:17.248+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.248+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59659
+[2025-08-28T10:12:17.253+0000] {processor.py:161} INFO - Started process (PID=59659) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:12:17.256+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py for tasks to queue
+[2025-08-28T10:12:17.260+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.259+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:12:17.262+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.262+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:12:17.268+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.268+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: latest_only_with_trigger>
+[2025-08-28T10:12:17.269+0000] {processor.py:840} INFO - DAG(s) 'latest_only_with_trigger' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2025-08-28T10:12:17.272+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.271+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:12:17.274+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.274+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:12:17.283+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.283+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (latest_only_with_trigger) changed
+[2025-08-28T10:12:17.294+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.294+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (latest_only_with_trigger) is unchanged. Skipping writing to DB
+[2025-08-28T10:12:17.297+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.297+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:12:17.320+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:17.319+0000] {dag.py:3954} INFO - Setting next_dagrun for latest_only_with_trigger to 2025-08-28 04:00:00+00:00, run_after=2025-08-28 08:00:00+00:00
+[2025-08-28T10:12:17.337+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_latest_only_with_trigger.py took 0.091 seconds

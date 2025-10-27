@@ -1,0 +1,60 @@
+[2025-08-28T10:10:50.879+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:50.877+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59470)
+[2025-08-28T10:10:50.882+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:50.882+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59470
+[2025-08-28T10:10:50.904+0000] {processor.py:161} INFO - Started process (PID=59470) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:10:50.911+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-28T10:10:50.919+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:50.919+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:10:50.930+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:50.929+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:10:50.956+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:50.955+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_skip_dag>
+[2025-08-28T10:10:50.963+0000] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:10:50.969+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:50.968+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:10:50.973+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:50.972+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:10:51.001+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.000+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_skip_dag) changed
+[2025-08-28T10:10:51.032+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.031+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_skip_dag) is unchanged. Skipping writing to DB
+[2025-08-28T10:10:51.036+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.035+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:10:51.091+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:51.090+0000] {dag.py:3954} INFO - Setting next_dagrun for example_skip_dag to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:10:51.140+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.263 seconds
+[2025-08-28T10:11:21.284+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:21.282+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59536)
+[2025-08-28T10:11:21.288+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:21.287+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59536
+[2025-08-28T10:11:21.311+0000] {processor.py:161} INFO - Started process (PID=59536) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:11:21.314+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-28T10:11:21.318+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:21.317+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:11:21.322+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:21.322+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:11:21.343+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:21.342+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_skip_dag>
+[2025-08-28T10:11:21.345+0000] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:11:21.351+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:21.351+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:21.353+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:21.353+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:21.385+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:21.384+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_skip_dag) changed
+[2025-08-28T10:11:21.417+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:21.416+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_skip_dag) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:21.419+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:21.418+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:21.481+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:21.480+0000] {dag.py:3954} INFO - Setting next_dagrun for example_skip_dag to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:11:21.539+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.258 seconds
+[2025-08-28T10:11:52.495+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:52.494+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59601)
+[2025-08-28T10:11:52.499+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:52.498+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59601
+[2025-08-28T10:11:52.518+0000] {processor.py:161} INFO - Started process (PID=59601) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:11:52.522+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-28T10:11:52.526+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:52.526+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:11:52.531+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:52.530+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:11:52.550+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:52.549+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_skip_dag>
+[2025-08-28T10:11:52.553+0000] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:11:52.559+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:52.558+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:52.562+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:52.561+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:52.593+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:52.593+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_skip_dag) changed
+[2025-08-28T10:11:52.623+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:52.623+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_skip_dag) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:52.628+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:52.628+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:52.689+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:52.688+0000] {dag.py:3954} INFO - Setting next_dagrun for example_skip_dag to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:11:52.748+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.254 seconds
+[2025-08-28T10:12:23.214+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:23.212+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59666)
+[2025-08-28T10:12:23.222+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:23.221+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59666
+[2025-08-28T10:12:23.263+0000] {processor.py:161} INFO - Started process (PID=59666) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:12:23.279+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-28T10:12:23.290+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:23.290+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:12:23.302+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:23.302+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:12:23.336+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:23.335+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_skip_dag>
+[2025-08-28T10:12:23.343+0000] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-28T10:12:23.356+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:23.355+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:12:23.362+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:23.361+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:12:23.399+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:23.398+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_skip_dag) changed
+[2025-08-28T10:12:23.437+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:23.436+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_skip_dag) is unchanged. Skipping writing to DB
+[2025-08-28T10:12:23.441+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:23.440+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:12:23.510+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:23.509+0000] {dag.py:3954} INFO - Setting next_dagrun for example_skip_dag to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:12:23.581+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.369 seconds

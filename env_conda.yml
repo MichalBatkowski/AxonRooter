@@ -1,0 +1,15 @@
+﻿channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - numpy
+  - pandas
+  - scipy
+  - scikit-image=0.17.2
+  - imageio
+  - matplotlib
+  - pip
+  - pip:
+      - patchify==0.2.3
+      - azureml-mlflow

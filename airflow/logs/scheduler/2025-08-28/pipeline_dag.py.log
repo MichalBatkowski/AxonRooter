@@ -1,0 +1,32 @@
+[2025-08-28T01:22:45.884+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:45.882+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59447)
+[2025-08-28T01:22:45.889+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:45.888+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59447
+[2025-08-28T01:22:45.908+0000] {processor.py:161} INFO - Started process (PID=59447) to work on /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T01:22:45.913+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_dag.py for tasks to queue
+[2025-08-28T01:22:45.918+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:45.918+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T01:22:45.960+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:45.959+0000] {dagbag.py:337} DEBUG - Importing /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T01:22:45.984+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T01:22:46.022+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_dag.py took 0.141 seconds
+[2025-08-28T10:11:05.878+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:05.876+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59512)
+[2025-08-28T10:11:05.881+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:05.881+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59512
+[2025-08-28T10:11:05.897+0000] {processor.py:161} INFO - Started process (PID=59512) to work on /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T10:11:05.899+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_dag.py for tasks to queue
+[2025-08-28T10:11:05.902+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:05.901+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T10:11:05.941+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:05.940+0000] {dagbag.py:337} DEBUG - Importing /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T10:11:05.961+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T10:11:05.997+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_dag.py took 0.121 seconds
+[2025-08-28T10:11:43.062+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.060+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59584)
+[2025-08-28T10:11:43.066+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.066+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59584
+[2025-08-28T10:11:43.084+0000] {processor.py:161} INFO - Started process (PID=59584) to work on /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T10:11:43.087+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_dag.py for tasks to queue
+[2025-08-28T10:11:43.090+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.090+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T10:11:43.159+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.159+0000] {dagbag.py:337} DEBUG - Importing /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T10:11:43.213+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T10:11:43.261+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_dag.py took 0.201 seconds
+[2025-08-28T10:12:15.659+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.658+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59650)
+[2025-08-28T10:12:15.660+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.660+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59650
+[2025-08-28T10:12:15.666+0000] {processor.py:161} INFO - Started process (PID=59650) to work on /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T10:12:15.667+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_dag.py for tasks to queue
+[2025-08-28T10:12:15.668+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.668+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T10:12:15.716+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.715+0000] {dagbag.py:337} DEBUG - Importing /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T10:12:15.754+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/pipeline_dag.py
+[2025-08-28T10:12:15.796+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_dag.py took 0.137 seconds

@@ -1,0 +1,60 @@
+[2025-08-28T10:10:47.598+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:47.596+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59468)
+[2025-08-28T10:10:47.631+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:47.631+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59468
+[2025-08-28T10:10:47.681+0000] {processor.py:161} INFO - Started process (PID=59468) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:10:47.710+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-08-28T10:10:47.744+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:47.744+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:10:47.767+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:47.766+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:10:47.807+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:47.806+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: tutorial>
+[2025-08-28T10:10:47.826+0000] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:10:47.859+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:47.859+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:10:47.876+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:47.875+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:10:47.923+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:47.922+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (tutorial) changed
+[2025-08-28T10:10:47.968+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:47.968+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (tutorial) is unchanged. Skipping writing to DB
+[2025-08-28T10:10:47.981+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:47.981+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:10:48.045+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:48.045+0000] {dag.py:3954} INFO - Setting next_dagrun for tutorial to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:10:50.729+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 3.134 seconds
+[2025-08-28T10:11:20.918+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:20.916+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59534)
+[2025-08-28T10:11:20.922+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:20.922+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59534
+[2025-08-28T10:11:20.940+0000] {processor.py:161} INFO - Started process (PID=59534) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:11:20.943+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-08-28T10:11:20.946+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:20.945+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:11:20.950+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:20.950+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:11:20.966+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:20.965+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: tutorial>
+[2025-08-28T10:11:20.970+0000] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:11:20.978+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:20.978+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:20.982+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:20.982+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:21.011+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:21.011+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (tutorial) changed
+[2025-08-28T10:11:21.036+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:21.036+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (tutorial) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:21.039+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:21.039+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:21.095+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:21.094+0000] {dag.py:3954} INFO - Setting next_dagrun for tutorial to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:11:21.144+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.228 seconds
+[2025-08-28T10:11:51.492+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:51.490+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59599)
+[2025-08-28T10:11:51.497+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:51.496+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59599
+[2025-08-28T10:11:51.519+0000] {processor.py:161} INFO - Started process (PID=59599) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:11:51.522+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-08-28T10:11:51.526+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:51.526+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:11:51.532+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:51.531+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:11:51.550+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:51.549+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: tutorial>
+[2025-08-28T10:11:51.552+0000] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:11:51.557+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:51.556+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:51.558+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:51.558+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:51.589+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:51.589+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (tutorial) changed
+[2025-08-28T10:11:51.613+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:51.612+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (tutorial) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:51.615+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:51.615+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:51.677+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:51.676+0000] {dag.py:3954} INFO - Setting next_dagrun for tutorial to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:11:51.737+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.247 seconds
+[2025-08-28T10:12:22.734+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:22.732+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59664)
+[2025-08-28T10:12:22.740+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:22.739+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59664
+[2025-08-28T10:12:22.766+0000] {processor.py:161} INFO - Started process (PID=59664) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:12:22.769+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-08-28T10:12:22.779+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:22.778+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:12:22.787+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:22.787+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:12:22.819+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:22.817+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: tutorial>
+[2025-08-28T10:12:22.827+0000] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-08-28T10:12:22.836+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:22.836+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:12:22.840+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:22.839+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:12:22.887+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:22.886+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (tutorial) changed
+[2025-08-28T10:12:22.936+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:22.935+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (tutorial) is unchanged. Skipping writing to DB
+[2025-08-28T10:12:22.949+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:22.949+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:12:23.031+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:23.030+0000] {dag.py:3954} INFO - Setting next_dagrun for tutorial to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:12:23.087+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.355 seconds

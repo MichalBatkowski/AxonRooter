@@ -1,0 +1,520 @@
+[2025-08-05T19:39:29.170+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-05T19:39:29.187+0000] {__init__.py:54} DEBUG - Loading core task runner: StandardTaskRunner
+[2025-08-05T19:39:29.201+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-05T19:39:29.207+0000] {base_task_runner.py:73} DEBUG - Planning to run as the  user
+[2025-08-05T19:39:29.213+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-08-05T19:39:29.233+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Task Instance State' PASSED: True, Task state queued was valid.
+[2025-08-05T19:39:29.241+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-05T19:39:29.241+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Trigger Rule' PASSED: True, The task instance did not have any upstream tasks.
+[2025-08-05T19:39:29.242+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Task Instance Not Running' PASSED: True, Task is not in running state.
+[2025-08-05T19:39:29.243+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-05T19:39:29.243+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]>
+[2025-08-05T19:39:29.246+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-05T19:39:29.249+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Trigger Rule' PASSED: True, The task instance did not have any upstream tasks.
+[2025-08-05T19:39:29.254+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Pool Slots Available' PASSED: True, There are enough open slots in default_pool to execute the task
+[2025-08-05T19:39:29.254+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Task Concurrency' PASSED: True, Task concurrency is not set.
+[2025-08-05T19:39:29.255+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-05T19:39:29.256+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]>
+[2025-08-05T19:39:29.256+0000] {taskinstance.py:2306} INFO - Starting attempt 3 of 4
+[2025-08-05T19:39:29.272+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): submit_hyperparameter_sweep> on 2025-07-01 00:00:00+00:00
+[2025-08-05T19:39:29.281+0000] {standard_task_runner.py:63} INFO - Started process 83 to run task
+[2025-08-05T19:39:29.286+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'axonrooter_monthly_hyperparameter_tuning', 'submit_hyperparameter_sweep', 'scheduled__2025-07-01T00:00:00+00:00', '--job-id', '11', '--raw', '--subdir', 'DAGS_FOLDER/hyperparameter_tuning_dag.py', '--cfg-path', '/tmp/tmp5u55maqd']
+[2025-08-05T19:39:29.291+0000] {standard_task_runner.py:91} INFO - Job 11: Subtask submit_hyperparameter_sweep
+[2025-08-05T19:39:29.293+0000] {cli_action_loggers.py:70} DEBUG - Calling callbacks: [<function default_action_log at 0x7f9e11d1cca0>]
+[2025-08-05T19:39:29.354+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-05T19:39:29.361+0000] {task_command.py:426} INFO - Running <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [running]> on host 4ab3c1846c72
+[2025-08-05T19:39:29.362+0000] {settings.py:363} DEBUG - Disposing DB connection pool (PID 83)
+[2025-08-05T19:39:29.363+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 83)
+[2025-08-05T19:39:29.364+0000] {settings.py:298} DEBUG - settings.prepare_engine_args(): Using NullPool
+[2025-08-05T19:39:29.411+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-05T19:39:29.414+0000] {taskinstance.py:1845} DEBUG - Clearing XCom data
+[2025-08-05T19:39:29.426+0000] {retries.py:91} DEBUG - Running RenderedTaskInstanceFields.write with retries. Try 1 of 3
+[2025-08-05T19:39:29.454+0000] {retries.py:91} DEBUG - Running RenderedTaskInstanceFields._do_delete_old_records with retries. Try 1 of 3
+[2025-08-05T19:39:29.467+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='axonrooter_monthly_hyperparameter_tuning' AIRFLOW_CTX_TASK_ID='submit_hyperparameter_sweep' AIRFLOW_CTX_EXECUTION_DATE='2025-07-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='3' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-07-01T00:00:00+00:00'
+[2025-08-05T19:39:29.468+0000] {__init__.py:119} DEBUG - Preparing lineage inlets and outlets
+[2025-08-05T19:39:29.470+0000] {__init__.py:158} DEBUG - inlets: [], outlets: []
+[2025-08-05T19:39:29.471+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-08-05T19:39:29.472+0000] {logging_mixin.py:188} INFO - 🚀 Starting hyperparameter sweep submission...
+[2025-08-05T19:39:29.477+0000] {logging_mixin.py:188} INFO - ❌ Failed to submit hyperparameter sweep: No module named 'hyperparameter_sweep'
+[2025-08-05T19:39:29.477+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-08-05T19:39:29.478+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/hyperparameter_tuning_dag.py", line 74, in submit_hyperparameter_sweep
+    from hyperparameter_sweep import submit_hyperparameter_sweep
+ModuleNotFoundError: No module named 'hyperparameter_sweep'
+[2025-08-05T19:39:29.495+0000] {taskinstance.py:562} DEBUG - Task Duration set to 0.251009
+[2025-08-05T19:39:29.496+0000] {taskinstance.py:584} DEBUG - Clearing next_method and next_kwargs.
+[2025-08-05T19:39:29.497+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=axonrooter_monthly_hyperparameter_tuning, task_id=submit_hyperparameter_sweep, run_id=scheduled__2025-07-01T00:00:00+00:00, execution_date=20250701T000000, start_date=20250805T193929, end_date=20250805T193929
+[2025-08-05T19:39:29.512+0000] {cli_action_loggers.py:88} DEBUG - Calling callbacks: []
+[2025-08-05T19:39:29.513+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 11 for task submit_hyperparameter_sweep (No module named 'hyperparameter_sweep'; 83)
+[2025-08-05T19:39:29.539+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2025-08-05T19:39:29.564+0000] {dagrun.py:932} DEBUG - number of tis tasks for <DagRun axonrooter_monthly_hyperparameter_tuning @ 2025-07-01 00:00:00+00:00: scheduled__2025-07-01T00:00:00+00:00, state:running, queued_at: 2025-08-05 19:29:06.501884+00:00. externally triggered: False>: 5 task(s)
+[2025-08-05T19:39:29.565+0000] {dagrun.py:953} DEBUG - number of scheduleable tasks for <DagRun axonrooter_monthly_hyperparameter_tuning @ 2025-07-01 00:00:00+00:00: scheduled__2025-07-01T00:00:00+00:00, state:running, queued_at: 2025-08-05 19:29:06.501884+00:00. externally triggered: False>: 5 task(s)
+[2025-08-05T19:39:29.566+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [up_for_retry]> dependency 'Trigger Rule' PASSED: True, The task instance did not have any upstream tasks.
+[2025-08-05T19:39:29.567+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [up_for_retry]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-05T19:39:29.568+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [up_for_retry]> dependency 'Not In Retry Period' PASSED: False, Task is not ready for retry yet but will be retried automatically. Current date is 2025-08-05T19:39:29.568182+00:00 and task will be retried at 2025-08-05T19:49:29.495017+00:00.
+[2025-08-05T19:39:29.568+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [up_for_retry]>, dependency 'Not In Retry Period' FAILED: Task is not ready for retry yet but will be retried automatically. Current date is 2025-08-05T19:39:29.568182+00:00 and task will be retried at 2025-08-05T19:49:29.495017+00:00.
+[2025-08-05T19:39:29.569+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'generate_visualizations'}
+[2025-08-05T19:39:29.570+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion scheduled__2025-07-01T00:00:00+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'generate_visualizations'}
+[2025-08-05T19:39:29.571+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-05T19:39:29.572+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-05T19:39:29.573+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'wait_for_sweep_completion'}
+[2025-08-05T19:39:29.573+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters scheduled__2025-07-01T00:00:00+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'wait_for_sweep_completion'}
+[2025-08-05T19:39:29.574+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-05T19:39:29.575+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-05T19:39:29.575+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'extract_best_hyperparameters'}
+[2025-08-05T19:39:29.576+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations scheduled__2025-07-01T00:00:00+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'extract_best_hyperparameters'}
+[2025-08-05T19:39:29.577+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-05T19:39:29.577+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-05T19:39:29.578+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'submit_hyperparameter_sweep'}
+[2025-08-05T19:39:29.578+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion scheduled__2025-07-01T00:00:00+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'submit_hyperparameter_sweep'}
+[2025-08-05T19:39:29.579+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Ready To Reschedule' PASSED: True, Task is not in reschedule mode.
+[2025-08-05T19:39:29.580+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-05T19:39:29.580+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-05T19:39:29.588+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-08-05T19:39:29.592+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2025-08-05T19:54:40.701+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-05T19:54:40.726+0000] {__init__.py:54} DEBUG - Loading core task runner: StandardTaskRunner
+[2025-08-05T19:54:40.746+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-05T19:54:40.755+0000] {base_task_runner.py:73} DEBUG - Planning to run as the  user
+[2025-08-05T19:54:40.762+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-08-05T19:54:40.784+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Task Instance State' PASSED: True, Task state queued was valid.
+[2025-08-05T19:54:40.794+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-05T19:54:40.796+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Trigger Rule' PASSED: True, The task instance did not have any upstream tasks.
+[2025-08-05T19:54:40.797+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-05T19:54:40.797+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Task Instance Not Running' PASSED: True, Task is not in running state.
+[2025-08-05T19:54:40.798+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]>
+[2025-08-05T19:54:40.799+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-05T19:54:40.803+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-05T19:54:40.804+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Trigger Rule' PASSED: True, The task instance did not have any upstream tasks.
+[2025-08-05T19:54:40.811+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Pool Slots Available' PASSED: True, There are enough open slots in default_pool to execute the task
+[2025-08-05T19:54:40.812+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Task Concurrency' PASSED: True, Task concurrency is not set.
+[2025-08-05T19:54:40.816+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]>
+[2025-08-05T19:54:40.817+0000] {taskinstance.py:2306} INFO - Starting attempt 3 of 4
+[2025-08-05T19:54:40.837+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): submit_hyperparameter_sweep> on 2025-07-01 00:00:00+00:00
+[2025-08-05T19:54:40.847+0000] {standard_task_runner.py:63} INFO - Started process 147 to run task
+[2025-08-05T19:54:40.853+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'axonrooter_monthly_hyperparameter_tuning', 'submit_hyperparameter_sweep', 'scheduled__2025-07-01T00:00:00+00:00', '--job-id', '18', '--raw', '--subdir', 'DAGS_FOLDER/hyperparameter_tuning_dag.py', '--cfg-path', '/tmp/tmp06b81bqq']
+[2025-08-05T19:54:40.860+0000] {standard_task_runner.py:91} INFO - Job 18: Subtask submit_hyperparameter_sweep
+[2025-08-05T19:54:40.861+0000] {cli_action_loggers.py:70} DEBUG - Calling callbacks: [<function default_action_log at 0x7fd7a3728ca0>]
+[2025-08-05T19:54:40.934+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-05T19:54:40.943+0000] {task_command.py:426} INFO - Running <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [running]> on host 3c9e787950ae
+[2025-08-05T19:54:40.943+0000] {settings.py:363} DEBUG - Disposing DB connection pool (PID 147)
+[2025-08-05T19:54:40.945+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 147)
+[2025-08-05T19:54:40.946+0000] {settings.py:298} DEBUG - settings.prepare_engine_args(): Using NullPool
+[2025-08-05T19:54:41.000+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-05T19:54:41.004+0000] {taskinstance.py:1845} DEBUG - Clearing XCom data
+[2025-08-05T19:54:41.017+0000] {retries.py:91} DEBUG - Running RenderedTaskInstanceFields.write with retries. Try 1 of 3
+[2025-08-05T19:54:41.046+0000] {retries.py:91} DEBUG - Running RenderedTaskInstanceFields._do_delete_old_records with retries. Try 1 of 3
+[2025-08-05T19:54:41.062+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='axonrooter_monthly_hyperparameter_tuning' AIRFLOW_CTX_TASK_ID='submit_hyperparameter_sweep' AIRFLOW_CTX_EXECUTION_DATE='2025-07-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='3' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-07-01T00:00:00+00:00'
+[2025-08-05T19:54:41.063+0000] {__init__.py:119} DEBUG - Preparing lineage inlets and outlets
+[2025-08-05T19:54:41.066+0000] {__init__.py:158} DEBUG - inlets: [], outlets: []
+[2025-08-05T19:54:41.067+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-08-05T19:54:41.069+0000] {logging_mixin.py:188} INFO - 🚀 Starting hyperparameter sweep submission...
+[2025-08-05T19:54:41.082+0000] {base.py:84} INFO - Using connection ID 'azure_ml_conn' for task execution.
+[2025-08-05T19:54:41.174+0000] {logging_mixin.py:188} INFO - ✅ Connected to Azure ML
+[2025-08-05T19:54:41.180+0000] {authority.py:75} DEBUG - Initializing with Entra authority: https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886
+[2025-08-05T19:54:41.182+0000] {_universal.py:511} INFO - Request URL: 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/v2.0/.well-known/openid-configuration'
+Request method: 'GET'
+Request headers:
+    'User-Agent': 'azsdk-python-identity/1.23.1 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+No body was attached to the request
+[2025-08-05T19:54:41.503+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'max-age=86400, private'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'P3P': 'REDACTED'
+    'x-ms-request-id': '3e6dcbb1-debd-4b0f-a7e8-d049cbaa0000'
+    'x-ms-ests-server': 'REDACTED'
+    'x-ms-srs': 'REDACTED'
+    'Content-Security-Policy-Report-Only': 'REDACTED'
+    'X-XSS-Protection': 'REDACTED'
+    'Set-Cookie': 'REDACTED'
+    'Date': 'Tue, 05 Aug 2025 19:54:40 GMT'
+    'Content-Length': '1753'
+[2025-08-05T19:54:41.507+0000] {authority.py:96} DEBUG - openid_config("https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/v2.0/.well-known/openid-configuration") = {'token_endpoint': '***', 'token_endpoint_auth_methods_supported': ['***', '***', '***'], 'jwks_uri': 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/discovery/v2.0/keys', 'response_modes_supported': ['query', 'fragment', 'form_post'], 'subject_types_supported': ['pairwise'], 'id_token_signing_alg_values_supported': ['***'], 'response_types_supported': ['code', 'id_token', 'code id_token', 'id_token token'], 'scopes_supported': ['openid', 'profile', 'email', 'offline_access'], 'issuer': 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/v2.0', 'request_uri_parameter_supported': False, 'userinfo_endpoint': 'https://graph.microsoft.com/oidc/userinfo', 'authorization_endpoint': '***', 'device_authorization_endpoint': '***', 'http_logout_supported': True, 'frontchannel_logout_supported': True, 'end_session_endpoint': 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/oauth2/v2.0/logout', 'claims_supported': ['sub', 'iss', 'cloud_instance_name', 'cloud_instance_host_name', 'cloud_graph_host_name', 'msgraph_host', 'aud', 'exp', 'iat', 'auth_time', 'acr', 'nonce', 'preferred_username', 'name', 'tid', 'ver', 'at_hash', 'c_hash', 'email'], 'kerberos_endpoint': 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/kerberos', 'tenant_region_scope': 'EU', 'cloud_instance_name': 'microsoftonline.com', 'cloud_graph_host_name': 'graph.windows.net', 'msgraph_host': 'graph.microsoft.com', 'rbac_url': 'https://pas.windows.net'}
+[2025-08-05T19:54:41.509+0000] {application.py:718} DEBUG - Broker enabled? None
+[2025-08-05T19:54:41.510+0000] {application.py:768} DEBUG - Region to be used: None
+[2025-08-05T19:54:41.522+0000] {telemetry.py:37} DEBUG - Generate or reuse correlation_id: c930048e-4994-4b33-9c12-54e79e56e01d
+[2025-08-05T19:54:41.524+0000] {_universal.py:508} INFO - Request URL: 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/oauth2/v2.0/token'
+Request method: 'POST'
+Request headers:
+    'Accept': 'application/json'
+    'x-client-sku': 'REDACTED'
+    'x-client-ver': 'REDACTED'
+    'x-client-os': 'REDACTED'
+    'x-ms-lib-capability': 'REDACTED'
+    'client-request-id': 'REDACTED'
+    'x-client-current-telemetry': 'REDACTED'
+    'x-client-last-telemetry': 'REDACTED'
+    'User-Agent': 'azsdk-python-identity/1.23.1 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+A body is sent with the request
+[2025-08-05T19:54:41.656+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-store, no-cache'
+    'Pragma': 'no-cache'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'P3P': 'REDACTED'
+    'client-request-id': 'REDACTED'
+    'x-ms-request-id': '3e6dcbb1-debd-4b0f-a7e8-d049cfaa0000'
+    'x-ms-ests-server': 'REDACTED'
+    'x-ms-clitelem': 'REDACTED'
+    'x-ms-srs': 'REDACTED'
+    'Content-Security-Policy-Report-Only': 'REDACTED'
+    'X-XSS-Protection': 'REDACTED'
+    'Set-Cookie': 'REDACTED'
+    'Date': 'Tue, 05 Aug 2025 19:54:40 GMT'
+    'Content-Length': '1818'
+[2025-08-05T19:54:41.660+0000] {token_cache.py:204} DEBUG - event={
+    "client_id": "a2230f31-0fda-428d-8c5c-ec79e91a49f5",
+    "data": {
+        "claims": null,
+        "scope": [
+            "https://management.azure.com/.default"
+        ]
+    },
+    "environment": "login.microsoftonline.com",
+    "grant_type": "client_credentials",
+    "params": null,
+    "response": {
+        "access_token": "********",
+        "expires_in": 86399,
+        "ext_expires_in": 86399,
+        "refresh_in": 43199,
+        "token_type": "Bearer"
+    },
+    "scope": [
+        "https://management.azure.com/.default"
+    ],
+    "token_endpoint": "https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/oauth2/v2.0/token"
+}
+[2025-08-05T19:54:41.661+0000] {get_token_mixin.py:148} INFO - ClientSecretCredential.get_token_info succeeded
+[2025-08-05T19:54:41.662+0000] {_universal.py:511} INFO - Request URL: 'https://management.azure.com/subscriptions/0a94de80-6d3b-49f2-b3e9-ec5818862801/resourceGroups/buas-y2/providers/Microsoft.MachineLearningServices/workspaces/CV9-2025/models/axonrooter-finetuned/versions?api-version=REDACTED&listViewType=REDACTED'
+Request method: 'GET'
+Request headers:
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '0686de4a-7236-11f0-a538-6658e92cabba'
+    'User-Agent': 'azure-ai-ml/1.28.1 azsdk-python-mgmt-machinelearningservices/0.1.0 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+[2025-08-05T19:54:42.533+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-cache'
+    'Pragma': 'no-cache'
+    'Content-Length': '14683'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Vary': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-reads': '249'
+    'x-ms-operation-identifier': 'REDACTED'
+    'Request-Context': 'REDACTED'
+    'x-ms-response-type': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'azureml-served-by-cluster': 'REDACTED'
+    'x-request-time': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-global-reads': 'REDACTED'
+    'x-ms-request-id': '42bac79c-47c9-4bea-95e9-b79bc80bb1ce'
+    'x-ms-correlation-request-id': 'REDACTED'
+    'x-ms-routing-request-id': 'REDACTED'
+    'X-Cache': 'REDACTED'
+    'X-MSEdge-Ref': 'Ref A: 4BDB971EA13146E68E969DE8766B82FE Ref B: CPH011050219034 Ref C: 2025-08-05T19:54:41Z'
+    'Date': 'Tue, 05 Aug 2025 19:54:41 GMT'
+[2025-08-05T19:54:42.547+0000] {application.py:1566} DEBUG - Cache hit an AT
+[2025-08-05T19:54:42.548+0000] {telemetry.py:37} DEBUG - Generate or reuse correlation_id: a64c344b-50e7-4748-8e17-1b66d0b1544a
+[2025-08-05T19:54:42.549+0000] {get_token_mixin.py:148} INFO - ClientSecretCredential.get_token_info succeeded
+[2025-08-05T19:54:42.550+0000] {_universal.py:511} INFO - Request URL: 'https://management.azure.com/subscriptions/0a94de80-6d3b-49f2-b3e9-ec5818862801/resourceGroups/buas-y2/providers/Microsoft.MachineLearningServices/workspaces/CV9-2025/data/bigger-segmentation-dataset-only-roots?api-version=REDACTED'
+Request method: 'GET'
+Request headers:
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '0757ae4e-7236-11f0-a538-6658e92cabba'
+    'User-Agent': 'azure-ai-ml/1.28.1 azsdk-python-mgmt-machinelearningservices/0.1.0 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+[2025-08-05T19:54:42.996+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-cache'
+    'Pragma': 'no-cache'
+    'Content-Length': '698'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Vary': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-reads': '249'
+    'x-ms-operation-identifier': 'REDACTED'
+    'Request-Context': 'REDACTED'
+    'x-ms-response-type': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'azureml-served-by-cluster': 'REDACTED'
+    'x-request-time': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-global-reads': 'REDACTED'
+    'x-ms-request-id': '7e550a16-a057-4f32-ad82-cacad3ebe455'
+    'x-ms-correlation-request-id': 'REDACTED'
+    'x-ms-routing-request-id': 'REDACTED'
+    'X-Cache': 'REDACTED'
+    'X-MSEdge-Ref': 'Ref A: 2359527FBBCD49CD8A1A65BC62F680BD Ref B: CPH011050218060 Ref C: 2025-08-05T19:54:42Z'
+    'Date': 'Tue, 05 Aug 2025 19:54:42 GMT'
+[2025-08-05T19:54:42.998+0000] {_universal.py:511} INFO - Request URL: 'https://management.azure.com/subscriptions/0a94de80-6d3b-49f2-b3e9-ec5818862801/resourceGroups/buas-y2/providers/Microsoft.MachineLearningServices/workspaces/CV9-2025/data/bigger-segmentation-dataset-only-roots/versions/1?api-version=REDACTED'
+Request method: 'GET'
+Request headers:
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '079c8e56-7236-11f0-a538-6658e92cabba'
+    'User-Agent': 'azure-ai-ml/1.28.1 azsdk-python-mgmt-machinelearningservices/0.1.0 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+[2025-08-05T19:54:43.316+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-cache'
+    'Pragma': 'no-cache'
+    'Content-Length': '1023'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Vary': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-reads': '249'
+    'x-ms-operation-identifier': 'REDACTED'
+    'Request-Context': 'REDACTED'
+    'x-ms-response-type': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'azureml-served-by-cluster': 'REDACTED'
+    'x-request-time': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-global-reads': 'REDACTED'
+    'x-ms-request-id': '7ad5719e-191a-4260-86c7-e482dd8d6aa8'
+    'x-ms-correlation-request-id': 'REDACTED'
+    'x-ms-routing-request-id': 'REDACTED'
+    'X-Cache': 'REDACTED'
+    'X-MSEdge-Ref': 'Ref A: 2F6A981ED0694E788EED9841E7526324 Ref B: CPH011050218060 Ref C: 2025-08-05T19:54:42Z'
+    'Date': 'Tue, 05 Aug 2025 19:54:42 GMT'
+[2025-08-05T19:54:43.319+0000] {_universal.py:511} INFO - Request URL: 'https://management.azure.com/subscriptions/0a94de80-6d3b-49f2-b3e9-ec5818862801/resourceGroups/buas-y2/providers/Microsoft.MachineLearningServices/workspaces/CV9-2025/environments/my-custom-env-2/versions/1.11?api-version=REDACTED'
+Request method: 'GET'
+Request headers:
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '07cd7016-7236-11f0-a538-6658e92cabba'
+    'User-Agent': 'azure-ai-ml/1.28.1 azsdk-python-mgmt-machinelearningservices/0.1.0 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+[2025-08-05T19:54:44.166+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-cache'
+    'Pragma': 'no-cache'
+    'Content-Length': '1740'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Vary': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-reads': '249'
+    'x-ms-operation-identifier': 'REDACTED'
+    'Request-Context': 'REDACTED'
+    'x-ms-response-type': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'azureml-served-by-cluster': 'REDACTED'
+    'x-request-time': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-global-reads': 'REDACTED'
+    'x-ms-request-id': '625f4216-855e-4127-b1b6-ccb73c4f83e8'
+    'x-ms-correlation-request-id': 'REDACTED'
+    'x-ms-routing-request-id': 'REDACTED'
+    'X-Cache': 'REDACTED'
+    'X-MSEdge-Ref': 'Ref A: 2A77ABC4C60A494D8234B94A1656DB74 Ref B: CPH011050218060 Ref C: 2025-08-05T19:54:43Z'
+    'Date': 'Tue, 05 Aug 2025 19:54:43 GMT'
+[2025-08-05T19:54:44.171+0000] {logging_mixin.py:188} INFO - 📦 Using model: axonrooter-finetuned v11
+[2025-08-05T19:54:44.172+0000] {logging_mixin.py:188} INFO - 📊 Using dataset: bigger-segmentation-dataset-only-roots v1
+[2025-08-05T19:54:44.175+0000] {_attr_dict.py:122} DEBUG - setting search_space to {'learning_rate': <azure.ai.ml.entities._job.sweep.search_space.Uniform object at 0x7fd76acc0c40>, 'batch_size': <azure.ai.ml.entities._job.sweep.search_space.Choice object at 0x7fd76ab68280>, 'optimizer': <azure.ai.ml.entities._job.sweep.search_space.Choice object at 0x7fd76ab6a9e0>, 'patch_size': <azure.ai.ml.entities._job.sweep.search_space.Choice object at 0x7fd76abb03d0>, 'epochs': <azure.ai.ml.entities._job.sweep.search_space.Choice object at 0x7fd76abb23e0>, 'early_stopping_patience': <azure.ai.ml.entities._job.sweep.search_space.Choice object at 0x7fd76abb09a0>}
+[2025-08-05T19:54:44.176+0000] {logging_mixin.py:188} INFO - 🚀 Submitting hyperparameter sweep job...
+[2025-08-05T19:54:44.694+0000] {log.py:232} WARNING - Class AutoDeleteSettingSchema: This is an experimental class, and may change at any time. Please see https://aka.ms/azuremlexperimental for more information.
+[2025-08-05T19:54:44.702+0000] {log.py:232} WARNING - Class AutoDeleteConditionSchema: This is an experimental class, and may change at any time. Please see https://aka.ms/azuremlexperimental for more information.
+[2025-08-05T19:54:44.708+0000] {log.py:232} WARNING - Class BaseAutoDeleteSettingSchema: This is an experimental class, and may change at any time. Please see https://aka.ms/azuremlexperimental for more information.
+[2025-08-05T19:54:44.723+0000] {log.py:232} WARNING - Class IntellectualPropertySchema: This is an experimental class, and may change at any time. Please see https://aka.ms/azuremlexperimental for more information.
+[2025-08-05T19:54:44.730+0000] {log.py:232} WARNING - Class ProtectionLevelSchema: This is an experimental class, and may change at any time. Please see https://aka.ms/azuremlexperimental for more information.
+[2025-08-05T19:54:44.738+0000] {log.py:232} WARNING - Class BaseIntellectualPropertySchema: This is an experimental class, and may change at any time. Please see https://aka.ms/azuremlexperimental for more information.
+[2025-08-05T19:54:44.747+0000] {_attr_dict.py:122} DEBUG - setting search_space to {'learning_rate': <azure.ai.ml.entities._job.sweep.search_space.Uniform object at 0x7fd76acc0c40>, 'batch_size': <azure.ai.ml.entities._job.sweep.search_space.Choice object at 0x7fd76ab68280>, 'optimizer': <azure.ai.ml.entities._job.sweep.search_space.Choice object at 0x7fd76ab6a9e0>, 'patch_size': <azure.ai.ml.entities._job.sweep.search_space.Choice object at 0x7fd76abb03d0>, 'epochs': <azure.ai.ml.entities._job.sweep.search_space.Choice object at 0x7fd76abb23e0>, 'early_stopping_patience': <azure.ai.ml.entities._job.sweep.search_space.Choice object at 0x7fd76abb09a0>}
+[2025-08-05T19:54:44.749+0000] {_attr_dict.py:109} DEBUG - getting schema_ignored
+[2025-08-05T19:54:44.750+0000] {_attr_dict.py:122} DEBUG - setting schema_ignored to {}
+[2025-08-05T19:54:44.781+0000] {log.py:232} WARNING - Warning: the provided asset name 'my-custom-env-2' will not be used for anonymous registration
+[2025-08-05T19:54:44.790+0000] {log.py:232} WARNING - Warning: the provided asset name 'my-custom-env-2' will not be used for anonymous registration
+[2025-08-05T19:54:44.795+0000] {log.py:232} WARNING - Warnings: [search_space: Unknown field.]
+[2025-08-05T19:54:44.796+0000] {logging_mixin.py:188} INFO - ❌ Failed to submit hyperparameter sweep: Object of type Uniform is not JSON serializable
+[2025-08-05T19:54:44.797+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-08-05T19:54:44.798+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/hyperparameter_tuning_dag.py", line 162, in submit_hyperparameter_sweep
+    submitted_job = ml_client.jobs.create_or_update(
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
+    return func(*args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/_telemetry/activity.py", line 371, in wrapper
+    return_value = f(*args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/operations/_job_operations.py", line 677, in create_or_update
+    self._validate(job, raise_on_failure=True)
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/_telemetry/activity.py", line 371, in wrapper
+    return_value = f(*args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/operations/_job_operations.py", line 579, in _validate
+    validation_result = job._validate(raise_error=raise_on_failure)
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/entities/_validation/schema.py", line 120, in _validate
+    return self._try_raise(result, raise_error=raise_error)
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/entities/_validation/schema.py", line 107, in _try_raise
+    return validation_result.try_raise(raise_error=raise_error, error_func=cls._create_validation_error)
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/entities/_validation/core.py", line 254, in try_raise
+    self.__repr__(),
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/entities/_validation/core.py", line 161, in __repr__
+    return json.dumps(self._to_dict(), indent=2)
+  File "/usr/local/lib/python3.10/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "/usr/local/lib/python3.10/json/encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "/usr/local/lib/python3.10/json/encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/local/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/local/lib/python3.10/json/encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "/usr/local/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/local/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/local/lib/python3.10/json/encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "/usr/local/lib/python3.10/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type Uniform is not JSON serializable
+[2025-08-05T19:54:44.810+0000] {taskinstance.py:562} DEBUG - Task Duration set to 4.010685
+[2025-08-05T19:54:44.812+0000] {taskinstance.py:584} DEBUG - Clearing next_method and next_kwargs.
+[2025-08-05T19:54:44.813+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=axonrooter_monthly_hyperparameter_tuning, task_id=submit_hyperparameter_sweep, run_id=scheduled__2025-07-01T00:00:00+00:00, execution_date=20250701T000000, start_date=20250805T195440, end_date=20250805T195444
+[2025-08-05T19:54:44.830+0000] {cli_action_loggers.py:88} DEBUG - Calling callbacks: []
+[2025-08-05T19:54:44.831+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 18 for task submit_hyperparameter_sweep (Object of type Uniform is not JSON serializable; 147)
+[2025-08-05T19:54:44.884+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2025-08-05T19:54:44.911+0000] {dagrun.py:932} DEBUG - number of tis tasks for <DagRun axonrooter_monthly_hyperparameter_tuning @ 2025-07-01 00:00:00+00:00: scheduled__2025-07-01T00:00:00+00:00, state:running, queued_at: 2025-08-05 19:42:25.187834+00:00. externally triggered: False>: 5 task(s)
+[2025-08-05T19:54:44.912+0000] {dagrun.py:953} DEBUG - number of scheduleable tasks for <DagRun axonrooter_monthly_hyperparameter_tuning @ 2025-07-01 00:00:00+00:00: scheduled__2025-07-01T00:00:00+00:00, state:running, queued_at: 2025-08-05 19:42:25.187834+00:00. externally triggered: False>: 5 task(s)
+[2025-08-05T19:54:44.913+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-05T19:54:44.914+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Ready To Reschedule' PASSED: True, Task is not in reschedule mode.
+[2025-08-05T19:54:44.915+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-05T19:54:44.916+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'submit_hyperparameter_sweep'}
+[2025-08-05T19:54:44.917+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion scheduled__2025-07-01T00:00:00+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'submit_hyperparameter_sweep'}
+[2025-08-05T19:54:44.918+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-05T19:54:44.918+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-05T19:54:44.919+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'wait_for_sweep_completion'}
+[2025-08-05T19:54:44.920+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters scheduled__2025-07-01T00:00:00+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'wait_for_sweep_completion'}
+[2025-08-05T19:54:44.920+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-05T19:54:44.921+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-05T19:54:44.922+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'extract_best_hyperparameters'}
+[2025-08-05T19:54:44.922+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations scheduled__2025-07-01T00:00:00+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'extract_best_hyperparameters'}
+[2025-08-05T19:54:44.923+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-05T19:54:44.924+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-05T19:54:44.924+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'generate_visualizations'}
+[2025-08-05T19:54:44.925+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion scheduled__2025-07-01T00:00:00+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'generate_visualizations'}
+[2025-08-05T19:54:44.926+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [up_for_retry]> dependency 'Not In Retry Period' PASSED: False, Task is not ready for retry yet but will be retried automatically. Current date is 2025-08-05T19:54:44.926330+00:00 and task will be retried at 2025-08-05T20:04:44.810358+00:00.
+[2025-08-05T19:54:44.926+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [up_for_retry]>, dependency 'Not In Retry Period' FAILED: Task is not ready for retry yet but will be retried automatically. Current date is 2025-08-05T19:54:44.926330+00:00 and task will be retried at 2025-08-05T20:04:44.810358+00:00.
+[2025-08-05T19:54:44.927+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [up_for_retry]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-05T19:54:44.928+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [up_for_retry]> dependency 'Trigger Rule' PASSED: True, The task instance did not have any upstream tasks.
+[2025-08-05T19:54:44.936+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-08-05T19:54:44.940+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2025-08-06T14:46:12.050+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-06T14:46:12.084+0000] {__init__.py:54} DEBUG - Loading core task runner: StandardTaskRunner
+[2025-08-06T14:46:12.108+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-06T14:46:12.121+0000] {base_task_runner.py:73} DEBUG - Planning to run as the  user
+[2025-08-06T14:46:12.132+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-08-06T14:46:12.163+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-06T14:46:12.164+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Task Instance Not Running' PASSED: True, Task is not in running state.
+[2025-08-06T14:46:12.177+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Trigger Rule' PASSED: True, The task instance did not have any upstream tasks.
+[2025-08-06T14:46:12.179+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-06T14:46:12.180+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Task Instance State' PASSED: True, Task state queued was valid.
+[2025-08-06T14:46:12.181+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]>
+[2025-08-06T14:46:12.182+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-06T14:46:12.195+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Pool Slots Available' PASSED: True, There are enough open slots in default_pool to execute the task
+[2025-08-06T14:46:12.197+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Task Concurrency' PASSED: True, Task concurrency is not set.
+[2025-08-06T14:46:12.202+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Trigger Rule' PASSED: True, The task instance did not have any upstream tasks.
+[2025-08-06T14:46:12.203+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-06T14:46:12.205+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [queued]>
+[2025-08-06T14:46:12.206+0000] {taskinstance.py:2306} INFO - Starting attempt 3 of 4
+[2025-08-06T14:46:12.239+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): submit_hyperparameter_sweep> on 2025-07-01 00:00:00+00:00
+[2025-08-06T14:46:12.254+0000] {standard_task_runner.py:63} INFO - Started process 292 to run task
+[2025-08-06T14:46:12.262+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'axonrooter_monthly_hyperparameter_tuning', 'submit_hyperparameter_sweep', 'scheduled__2025-07-01T00:00:00+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/hyperparameter_tuning_dag.py', '--cfg-path', '/tmp/tmpyjuyz0k8']
+[2025-08-06T14:46:12.269+0000] {standard_task_runner.py:91} INFO - Job 5: Subtask submit_hyperparameter_sweep
+[2025-08-06T14:46:12.272+0000] {cli_action_loggers.py:70} DEBUG - Calling callbacks: [<function default_action_log at 0x7f1070278ca0>]
+[2025-08-06T14:46:12.366+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-06T14:46:12.379+0000] {task_command.py:426} INFO - Running <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [running]> on host 1f84a86410d5
+[2025-08-06T14:46:12.381+0000] {settings.py:363} DEBUG - Disposing DB connection pool (PID 292)
+[2025-08-06T14:46:12.383+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 292)
+[2025-08-06T14:46:12.384+0000] {settings.py:298} DEBUG - settings.prepare_engine_args(): Using NullPool
+[2025-08-06T14:46:12.458+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-06T14:46:12.463+0000] {taskinstance.py:1845} DEBUG - Clearing XCom data
+[2025-08-06T14:46:12.482+0000] {retries.py:91} DEBUG - Running RenderedTaskInstanceFields.write with retries. Try 1 of 3
+[2025-08-06T14:46:12.526+0000] {retries.py:91} DEBUG - Running RenderedTaskInstanceFields._do_delete_old_records with retries. Try 1 of 3
+[2025-08-06T14:46:12.549+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='axonrooter_monthly_hyperparameter_tuning' AIRFLOW_CTX_TASK_ID='submit_hyperparameter_sweep' AIRFLOW_CTX_EXECUTION_DATE='2025-07-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='3' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-07-01T00:00:00+00:00'
+[2025-08-06T14:46:12.551+0000] {__init__.py:119} DEBUG - Preparing lineage inlets and outlets
+[2025-08-06T14:46:12.554+0000] {__init__.py:158} DEBUG - inlets: [], outlets: []
+[2025-08-06T14:46:12.556+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-08-06T14:46:12.558+0000] {logging_mixin.py:188} INFO - 🚀 Starting hyperparameter sweep submission...
+[2025-08-06T14:46:12.559+0000] {logging_mixin.py:188} INFO - 📦 Starting imports...
+[2025-08-06T14:46:12.561+0000] {logging_mixin.py:188} INFO - ❌ Import failed: cannot import name 'SweepJobLimits' from 'azure.ai.ml.entities' (/home/***/.local/lib/python3.10/site-packages/azure/ai/ml/entities/__init__.py)
+[2025-08-06T14:46:12.562+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-08-06T14:46:12.563+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/hyperparameter_tuning_dag.py", line 76, in submit_hyperparameter_sweep
+    from azure.ai.ml.entities import SweepJobLimits
+ImportError: cannot import name 'SweepJobLimits' from 'azure.ai.ml.entities' (/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/entities/__init__.py)
+[2025-08-06T14:46:12.589+0000] {taskinstance.py:562} DEBUG - Task Duration set to 0.406929
+[2025-08-06T14:46:12.592+0000] {taskinstance.py:584} DEBUG - Clearing next_method and next_kwargs.
+[2025-08-06T14:46:12.594+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=axonrooter_monthly_hyperparameter_tuning, task_id=submit_hyperparameter_sweep, run_id=scheduled__2025-07-01T00:00:00+00:00, execution_date=20250701T000000, start_date=20250806T144612, end_date=20250806T144612
+[2025-08-06T14:46:12.619+0000] {cli_action_loggers.py:88} DEBUG - Calling callbacks: []
+[2025-08-06T14:46:12.620+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 5 for task submit_hyperparameter_sweep (cannot import name 'SweepJobLimits' from 'azure.ai.ml.entities' (/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/entities/__init__.py); 292)
+[2025-08-06T14:46:12.679+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2025-08-06T14:46:12.714+0000] {dagrun.py:932} DEBUG - number of tis tasks for <DagRun axonrooter_monthly_hyperparameter_tuning @ 2025-07-01 00:00:00+00:00: scheduled__2025-07-01T00:00:00+00:00, state:running, queued_at: 2025-08-06 14:32:03.499481+00:00. externally triggered: False>: 5 task(s)
+[2025-08-06T14:46:12.716+0000] {dagrun.py:953} DEBUG - number of scheduleable tasks for <DagRun axonrooter_monthly_hyperparameter_tuning @ 2025-07-01 00:00:00+00:00: scheduled__2025-07-01T00:00:00+00:00, state:running, queued_at: 2025-08-06 14:32:03.499481+00:00. externally triggered: False>: 5 task(s)
+[2025-08-06T14:46:12.718+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-06T14:46:12.720+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'wait_for_sweep_completion'}
+[2025-08-06T14:46:12.721+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters scheduled__2025-07-01T00:00:00+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'wait_for_sweep_completion'}
+[2025-08-06T14:46:12.723+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-06T14:46:12.724+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-06T14:46:12.726+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'extract_best_hyperparameters'}
+[2025-08-06T14:46:12.727+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations scheduled__2025-07-01T00:00:00+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'extract_best_hyperparameters'}
+[2025-08-06T14:46:12.729+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-06T14:46:12.730+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-06T14:46:12.732+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'generate_visualizations'}
+[2025-08-06T14:46:12.733+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion scheduled__2025-07-01T00:00:00+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'generate_visualizations'}
+[2025-08-06T14:46:12.734+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-06T14:46:12.735+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [up_for_retry]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-06T14:46:12.736+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [up_for_retry]> dependency 'Trigger Rule' PASSED: True, The task instance did not have any upstream tasks.
+[2025-08-06T14:46:12.738+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [up_for_retry]> dependency 'Not In Retry Period' PASSED: False, Task is not ready for retry yet but will be retried automatically. Current date is 2025-08-06T14:46:12.738203+00:00 and task will be retried at 2025-08-06T14:56:12.589783+00:00.
+[2025-08-06T14:46:12.740+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep scheduled__2025-07-01T00:00:00+00:00 [up_for_retry]>, dependency 'Not In Retry Period' FAILED: Task is not ready for retry yet but will be retried automatically. Current date is 2025-08-06T14:46:12.738203+00:00 and task will be retried at 2025-08-06T14:56:12.589783+00:00.
+[2025-08-06T14:46:12.741+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-06T14:46:12.743+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'submit_hyperparameter_sweep'}
+[2025-08-06T14:46:12.744+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion scheduled__2025-07-01T00:00:00+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'submit_hyperparameter_sweep'}
+[2025-08-06T14:46:12.745+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-06T14:46:12.747+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion scheduled__2025-07-01T00:00:00+00:00 [None]> dependency 'Ready To Reschedule' PASSED: True, Task is not in reschedule mode.
+[2025-08-06T14:46:12.759+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-08-06T14:46:12.767+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

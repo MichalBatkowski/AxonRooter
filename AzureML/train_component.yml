@@ -1,0 +1,65 @@
+$schema: https://azuremlschemas.azureedge.net/latest/commandComponent.schema.json
+type: command
+
+name: train2
+display_name: Enhanced AxonRooter Training Component with Hyperparameters
+version: 6
+description: Training component for AxonRooter with hyperparameter tuning support
+
+inputs:
+  # Data inputs
+  data_root:
+    type: uri_folder
+    description: Root directory containing train/val images and masks
+  pretrained_model:
+    type: uri_file
+    description: Path to pretrained model file
+
+  # Hyperparameters for tuning
+  learning_rate:
+    type: number
+    default: 0.001
+    description: Learning rate for optimizer
+  batch_size:
+    type: integer
+    default: 16
+    description: Batch size for training
+  epochs:
+    type: integer
+    default: 10
+    description: Maximum number of epochs to train
+  optimizer:
+    type: string
+    default: adam
+    description: Optimizer type (adam, sgd, rmsprop)
+  early_stopping_patience:
+    type: integer
+    default: 3
+    description: Early stopping patience
+
+  # Fixed parameters
+  patch_size:
+    type: integer
+    default: 256
+    description: Size of image patches
+
+outputs:
+  model:
+    type: uri_folder
+    description: Directory containing trained model
+
+code: ../AxonRooter/src/axonrooter
+
+command: >-
+  python train.py
+  --pretrained-model ${{inputs.pretrained_model}}
+  --data-root ${{inputs.data_root}}
+  --model-dir ${{outputs.model}}
+  --patch-size ${{inputs.patch_size}}
+  --batch-size ${{inputs.batch_size}}
+  --epochs ${{inputs.epochs}}
+  --learning-rate ${{inputs.learning_rate}}
+  --optimizer ${{inputs.optimizer}}
+  --early-stopping-patience ${{inputs.early_stopping_patience}}
+
+environment: azureml:my-custom-env-2:1.11

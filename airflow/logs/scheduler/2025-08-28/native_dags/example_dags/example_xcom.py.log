@@ -1,0 +1,45 @@
+[2025-08-28T10:10:55.666+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:55.664+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59487)
+[2025-08-28T10:10:55.675+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:55.674+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59487
+[2025-08-28T10:10:55.695+0000] {processor.py:161} INFO - Started process (PID=59487) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-08-28T10:10:55.699+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-08-28T10:10:55.703+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:55.703+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-08-28T10:10:55.712+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:55.711+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-08-28T10:10:55.733+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:55.731+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_xcom>
+[2025-08-28T10:10:55.738+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-08-28T10:10:55.744+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:55.743+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:10:55.749+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:55.748+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:10:55.781+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:55.780+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_xcom) changed
+[2025-08-28T10:10:55.811+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:55.810+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_xcom) is unchanged. Skipping writing to DB
+[2025-08-28T10:10:55.814+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:55.813+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:10:55.871+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:55.870+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-08-28T10:10:55.918+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.255 seconds
+[2025-08-28T10:11:26.306+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.304+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59553)
+[2025-08-28T10:11:26.309+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.309+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59553
+[2025-08-28T10:11:26.324+0000] {processor.py:161} INFO - Started process (PID=59553) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-08-28T10:11:26.326+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-08-28T10:11:26.329+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.328+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-08-28T10:11:26.332+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.332+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-08-28T10:11:26.352+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.349+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_xcom>
+[2025-08-28T10:11:26.353+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-08-28T10:11:26.357+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.357+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:26.359+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.359+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:26.386+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.385+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_xcom) changed
+[2025-08-28T10:11:26.409+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.409+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_xcom) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:26.411+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.411+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:26.462+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:26.462+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-08-28T10:11:26.514+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.209 seconds
+[2025-08-28T10:11:59.129+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.127+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59619)
+[2025-08-28T10:11:59.133+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.133+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59619
+[2025-08-28T10:11:59.149+0000] {processor.py:161} INFO - Started process (PID=59619) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-08-28T10:11:59.152+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-08-28T10:11:59.156+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.155+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-08-28T10:11:59.160+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.160+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-08-28T10:11:59.181+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.178+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_xcom>
+[2025-08-28T10:11:59.182+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-08-28T10:11:59.188+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.187+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:59.189+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.189+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:59.221+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.220+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_xcom) changed
+[2025-08-28T10:11:59.251+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.250+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_xcom) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:59.256+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.255+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:59.314+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:59.313+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-08-28T10:11:59.374+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.247 seconds

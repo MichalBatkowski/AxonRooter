@@ -1,0 +1,45 @@
+[2025-08-28T10:10:57.270+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.268+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59495)
+[2025-08-28T10:10:57.273+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.273+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59495
+[2025-08-28T10:10:57.295+0000] {processor.py:161} INFO - Started process (PID=59495) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-08-28T10:10:57.301+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-08-28T10:10:57.307+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.306+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-08-28T10:10:57.314+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.313+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-08-28T10:10:57.355+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.352+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_kubernetes_executor>
+[2025-08-28T10:10:57.357+0000] {processor.py:840} INFO - DAG(s) 'example_kubernetes_executor' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-08-28T10:10:57.367+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.366+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:10:57.370+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.369+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:10:57.400+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.400+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_kubernetes_executor) changed
+[2025-08-28T10:10:57.483+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.482+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_kubernetes_executor) is unchanged. Skipping writing to DB
+[2025-08-28T10:10:57.485+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.484+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:10:57.523+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:10:57.522+0000] {dag.py:3954} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-08-28T10:10:57.573+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.304 seconds
+[2025-08-28T10:11:28.169+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.168+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59561)
+[2025-08-28T10:11:28.172+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.172+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59561
+[2025-08-28T10:11:28.187+0000] {processor.py:161} INFO - Started process (PID=59561) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-08-28T10:11:28.190+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-08-28T10:11:28.192+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.192+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-08-28T10:11:28.196+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.196+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-08-28T10:11:28.234+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.231+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_kubernetes_executor>
+[2025-08-28T10:11:28.236+0000] {processor.py:840} INFO - DAG(s) 'example_kubernetes_executor' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-08-28T10:11:28.240+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.240+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:28.242+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.241+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:28.271+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.270+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_kubernetes_executor) changed
+[2025-08-28T10:11:28.339+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.339+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_kubernetes_executor) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:28.341+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.341+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:28.370+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:28.370+0000] {dag.py:3954} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-08-28T10:11:28.416+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.249 seconds
+[2025-08-28T10:12:00.969+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:00.967+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59627)
+[2025-08-28T10:12:00.974+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:00.973+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59627
+[2025-08-28T10:12:00.989+0000] {processor.py:161} INFO - Started process (PID=59627) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-08-28T10:12:00.992+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-08-28T10:12:00.995+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:00.995+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-08-28T10:12:01.000+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.000+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-08-28T10:12:01.039+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.037+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_kubernetes_executor>
+[2025-08-28T10:12:01.041+0000] {processor.py:840} INFO - DAG(s) 'example_kubernetes_executor' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-08-28T10:12:01.046+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.045+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:12:01.048+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.047+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:12:01.076+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.075+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_kubernetes_executor) changed
+[2025-08-28T10:12:01.149+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.149+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_kubernetes_executor) is unchanged. Skipping writing to DB
+[2025-08-28T10:12:01.153+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.152+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:12:01.188+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:01.187+0000] {dag.py:3954} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-08-28T10:12:01.240+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.273 seconds

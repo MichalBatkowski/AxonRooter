@@ -1,0 +1,718 @@
+[2025-08-07T12:55:36.086+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-07T12:55:36.155+0000] {__init__.py:54} DEBUG - Loading core task runner: StandardTaskRunner
+[2025-08-07T12:55:36.187+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-07T12:55:36.229+0000] {base_task_runner.py:73} DEBUG - Planning to run as the  user
+[2025-08-07T12:55:36.273+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-08-07T12:55:36.341+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Task Instance Not Running' PASSED: True, Task is not in running state.
+[2025-08-07T12:55:36.343+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-07T12:55:36.345+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-07T12:55:36.348+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Task Instance State' PASSED: True, Task state queued was valid.
+[2025-08-07T12:55:36.349+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Trigger Rule' PASSED: True, The task instance did not have any upstream tasks.
+[2025-08-07T12:55:36.350+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]>
+[2025-08-07T12:55:36.357+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-07T12:55:36.368+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Pool Slots Available' PASSED: True, There are enough open slots in default_pool to execute the task
+[2025-08-07T12:55:36.370+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Task Concurrency' PASSED: True, Task concurrency is not set.
+[2025-08-07T12:55:36.371+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-07T12:55:36.376+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]> dependency 'Trigger Rule' PASSED: True, The task instance did not have any upstream tasks.
+[2025-08-07T12:55:36.378+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [queued]>
+[2025-08-07T12:55:36.379+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-08-07T12:55:36.422+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): submit_hyperparameter_sweep> on 2025-08-06 14:33:08.743521+00:00
+[2025-08-07T12:55:36.455+0000] {standard_task_runner.py:63} INFO - Started process 78 to run task
+[2025-08-07T12:55:36.464+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'axonrooter_monthly_hyperparameter_tuning', 'submit_hyperparameter_sweep', 'manual__2025-08-06T14:33:08.743521+00:00', '--job-id', '18', '--raw', '--subdir', 'DAGS_FOLDER/hyperparameter_tuning_dag.py', '--cfg-path', '/tmp/tmpvey01vk1']
+[2025-08-07T12:55:36.477+0000] {standard_task_runner.py:91} INFO - Job 18: Subtask submit_hyperparameter_sweep
+[2025-08-07T12:55:36.480+0000] {cli_action_loggers.py:70} DEBUG - Calling callbacks: [<function default_action_log at 0x7f7a87124ca0>]
+[2025-08-07T12:55:36.588+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-07T12:55:36.600+0000] {task_command.py:426} INFO - Running <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [running]> on host 73efbcc72a03
+[2025-08-07T12:55:36.602+0000] {settings.py:363} DEBUG - Disposing DB connection pool (PID 78)
+[2025-08-07T12:55:36.603+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 78)
+[2025-08-07T12:55:36.604+0000] {settings.py:298} DEBUG - settings.prepare_engine_args(): Using NullPool
+[2025-08-07T12:55:36.686+0000] {taskinstance.py:1042} DEBUG - previous_execution_date was called
+[2025-08-07T12:55:36.691+0000] {taskinstance.py:1845} DEBUG - Clearing XCom data
+[2025-08-07T12:55:36.714+0000] {retries.py:91} DEBUG - Running RenderedTaskInstanceFields.write with retries. Try 1 of 3
+[2025-08-07T12:55:36.776+0000] {retries.py:91} DEBUG - Running RenderedTaskInstanceFields._do_delete_old_records with retries. Try 1 of 3
+[2025-08-07T12:55:36.799+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='axonrooter_monthly_hyperparameter_tuning' AIRFLOW_CTX_TASK_ID='submit_hyperparameter_sweep' AIRFLOW_CTX_EXECUTION_DATE='2025-08-06T14:33:08.743521+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-08-06T14:33:08.743521+00:00'
+[2025-08-07T12:55:36.801+0000] {__init__.py:119} DEBUG - Preparing lineage inlets and outlets
+[2025-08-07T12:55:36.805+0000] {__init__.py:158} DEBUG - inlets: [], outlets: []
+[2025-08-07T12:55:36.806+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-08-07T12:55:36.809+0000] {logging_mixin.py:188} INFO - 🚀 Starting hyperparameter sweep submission...
+[2025-08-07T12:55:36.810+0000] {logging_mixin.py:188} INFO - 📦 Starting imports...
+[2025-08-07T12:55:36.812+0000] {logging_mixin.py:188} INFO - ✅ All imports successful
+[2025-08-07T12:55:36.813+0000] {logging_mixin.py:188} INFO - 🔗 Getting Azure ML connection...
+[2025-08-07T12:55:36.837+0000] {base.py:84} INFO - Using connection ID 'azure_ml_conn' for task execution.
+[2025-08-07T12:55:36.838+0000] {logging_mixin.py:188} INFO - ✅ Got connection object
+[2025-08-07T12:55:36.840+0000] {logging_mixin.py:188} INFO - ✅ Got extra fields: ['tenant_id', 'client_id', 'client_secret', 'subscription_id', 'resource_group', 'workspace_name']
+[2025-08-07T12:55:36.841+0000] {logging_mixin.py:188} INFO - 🔐 Creating credentials...
+[2025-08-07T12:55:36.844+0000] {logging_mixin.py:188} INFO - ✅ Created credentials
+[2025-08-07T12:55:36.845+0000] {logging_mixin.py:188} INFO - 🌐 Creating ML client...
+[2025-08-07T12:55:36.968+0000] {logging_mixin.py:188} INFO - ✅ Connected to Azure ML
+[2025-08-07T12:55:36.976+0000] {authority.py:75} DEBUG - Initializing with Entra authority: https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886
+[2025-08-07T12:55:36.979+0000] {_universal.py:511} INFO - Request URL: 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/v2.0/.well-known/openid-configuration'
+Request method: 'GET'
+Request headers:
+    'User-Agent': 'azsdk-python-identity/1.23.1 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+No body was attached to the request
+[2025-08-07T12:55:37.468+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'max-age=86400, private'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'P3P': 'REDACTED'
+    'x-ms-request-id': 'e785560c-3957-4889-9307-c4abadd76f00'
+    'x-ms-ests-server': 'REDACTED'
+    'x-ms-srs': 'REDACTED'
+    'Content-Security-Policy-Report-Only': 'REDACTED'
+    'X-XSS-Protection': 'REDACTED'
+    'Set-Cookie': 'REDACTED'
+    'Date': 'Thu, 07 Aug 2025 12:55:36 GMT'
+    'Content-Length': '1753'
+[2025-08-07T12:55:37.481+0000] {authority.py:96} DEBUG - openid_config("https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/v2.0/.well-known/openid-configuration") = {'token_endpoint': '***', 'token_endpoint_auth_methods_supported': ['***', '***', '***'], 'jwks_uri': 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/discovery/v2.0/keys', 'response_modes_supported': ['query', 'fragment', 'form_post'], 'subject_types_supported': ['pairwise'], 'id_token_signing_alg_values_supported': ['***'], 'response_types_supported': ['code', 'id_token', 'code id_token', 'id_token token'], 'scopes_supported': ['openid', 'profile', 'email', 'offline_access'], 'issuer': 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/v2.0', 'request_uri_parameter_supported': False, 'userinfo_endpoint': 'https://graph.microsoft.com/oidc/userinfo', 'authorization_endpoint': '***', 'device_authorization_endpoint': '***', 'http_logout_supported': True, 'frontchannel_logout_supported': True, 'end_session_endpoint': 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/oauth2/v2.0/logout', 'claims_supported': ['sub', 'iss', 'cloud_instance_name', 'cloud_instance_host_name', 'cloud_graph_host_name', 'msgraph_host', 'aud', 'exp', 'iat', 'auth_time', 'acr', 'nonce', 'preferred_username', 'name', 'tid', 'ver', 'at_hash', 'c_hash', 'email'], 'kerberos_endpoint': 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/kerberos', 'tenant_region_scope': 'EU', 'cloud_instance_name': 'microsoftonline.com', 'cloud_graph_host_name': 'graph.windows.net', 'msgraph_host': 'graph.microsoft.com', 'rbac_url': 'https://pas.windows.net'}
+[2025-08-07T12:55:37.493+0000] {application.py:718} DEBUG - Broker enabled? None
+[2025-08-07T12:55:37.509+0000] {application.py:768} DEBUG - Region to be used: None
+[2025-08-07T12:55:37.530+0000] {telemetry.py:37} DEBUG - Generate or reuse correlation_id: bf98282a-6dc8-46a2-a673-e53d69618689
+[2025-08-07T12:55:37.543+0000] {_universal.py:508} INFO - Request URL: 'https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/oauth2/v2.0/token'
+Request method: 'POST'
+Request headers:
+    'Accept': 'application/json'
+    'x-client-sku': 'REDACTED'
+    'x-client-ver': 'REDACTED'
+    'x-client-os': 'REDACTED'
+    'x-ms-lib-capability': 'REDACTED'
+    'client-request-id': 'REDACTED'
+    'x-client-current-telemetry': 'REDACTED'
+    'x-client-last-telemetry': 'REDACTED'
+    'User-Agent': 'azsdk-python-identity/1.23.1 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+A body is sent with the request
+[2025-08-07T12:55:37.741+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-store, no-cache'
+    'Pragma': 'no-cache'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'P3P': 'REDACTED'
+    'client-request-id': 'REDACTED'
+    'x-ms-request-id': '94fba7cd-2aaf-4127-82f6-04b05f304100'
+    'x-ms-ests-server': 'REDACTED'
+    'x-ms-clitelem': 'REDACTED'
+    'x-ms-srs': 'REDACTED'
+    'Content-Security-Policy-Report-Only': 'REDACTED'
+    'X-XSS-Protection': 'REDACTED'
+    'Set-Cookie': 'REDACTED'
+    'Date': 'Thu, 07 Aug 2025 12:55:36 GMT'
+    'Content-Length': '1820'
+[2025-08-07T12:55:37.742+0000] {token_cache.py:204} DEBUG - event={
+    "client_id": "a2230f31-0fda-428d-8c5c-ec79e91a49f5",
+    "data": {
+        "claims": null,
+        "scope": [
+            "https://management.azure.com/.default"
+        ]
+    },
+    "environment": "login.microsoftonline.com",
+    "grant_type": "client_credentials",
+    "params": null,
+    "response": {
+        "access_token": "********",
+        "expires_in": 86399,
+        "ext_expires_in": 86399,
+        "refresh_in": 43199,
+        "token_type": "Bearer"
+    },
+    "scope": [
+        "https://management.azure.com/.default"
+    ],
+    "token_endpoint": "https://login.microsoftonline.com/0a33589b-0036-4fe8-a829-3ed0926af886/oauth2/v2.0/token"
+}
+[2025-08-07T12:55:37.743+0000] {get_token_mixin.py:148} INFO - ClientSecretCredential.get_token_info succeeded
+[2025-08-07T12:55:37.744+0000] {_universal.py:511} INFO - Request URL: 'https://management.azure.com/subscriptions/0a94de80-6d3b-49f2-b3e9-ec5818862801/resourceGroups/buas-y2/providers/Microsoft.MachineLearningServices/workspaces/CV9-2025/models/axonrooter-finetuned/versions?api-version=REDACTED&listViewType=REDACTED'
+Request method: 'GET'
+Request headers:
+    'Accept': 'application/json'
+    'x-ms-client-request-id': 'd03d345c-738d-11f0-a06c-067959f88a1e'
+    'User-Agent': 'azure-ai-ml/1.28.1 azsdk-python-mgmt-machinelearningservices/0.1.0 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+[2025-08-07T12:55:38.862+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-cache'
+    'Pragma': 'no-cache'
+    'Content-Length': '14683'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Vary': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-reads': '249'
+    'x-ms-operation-identifier': 'REDACTED'
+    'Request-Context': 'REDACTED'
+    'x-ms-response-type': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'azureml-served-by-cluster': 'REDACTED'
+    'x-request-time': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-global-reads': 'REDACTED'
+    'x-ms-request-id': '30c6ea71-c7d3-4208-b596-cba3d3113213'
+    'x-ms-correlation-request-id': 'REDACTED'
+    'x-ms-routing-request-id': 'REDACTED'
+    'X-Cache': 'REDACTED'
+    'X-MSEdge-Ref': 'Ref A: D5357A10D35445E6B892E8ECB3AF514A Ref B: CPH011050219036 Ref C: 2025-08-07T12:55:37Z'
+    'Date': 'Thu, 07 Aug 2025 12:55:37 GMT'
+[2025-08-07T12:55:38.878+0000] {application.py:1566} DEBUG - Cache hit an AT
+[2025-08-07T12:55:38.879+0000] {telemetry.py:37} DEBUG - Generate or reuse correlation_id: b3271998-7983-415e-aaca-c79594dc3a81
+[2025-08-07T12:55:38.880+0000] {get_token_mixin.py:148} INFO - ClientSecretCredential.get_token_info succeeded
+[2025-08-07T12:55:38.880+0000] {_universal.py:511} INFO - Request URL: 'https://management.azure.com/subscriptions/0a94de80-6d3b-49f2-b3e9-ec5818862801/resourceGroups/buas-y2/providers/Microsoft.MachineLearningServices/workspaces/CV9-2025/data/bigger-segmentation-dataset-only-roots?api-version=REDACTED'
+Request method: 'GET'
+Request headers:
+    'Accept': 'application/json'
+    'x-ms-client-request-id': 'd15fcd04-738d-11f0-a06c-067959f88a1e'
+    'User-Agent': 'azure-ai-ml/1.28.1 azsdk-python-mgmt-machinelearningservices/0.1.0 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+[2025-08-07T12:55:39.496+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-cache'
+    'Pragma': 'no-cache'
+    'Content-Length': '698'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Vary': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-reads': '249'
+    'x-ms-operation-identifier': 'REDACTED'
+    'Request-Context': 'REDACTED'
+    'x-ms-response-type': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'azureml-served-by-cluster': 'REDACTED'
+    'x-request-time': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-global-reads': 'REDACTED'
+    'x-ms-request-id': '57f4d754-c338-463c-9e42-5947931e245e'
+    'x-ms-correlation-request-id': 'REDACTED'
+    'x-ms-routing-request-id': 'REDACTED'
+    'X-Cache': 'REDACTED'
+    'X-MSEdge-Ref': 'Ref A: 4285523DBC914D829A5F434F8D0B70E8 Ref B: CPH011050219036 Ref C: 2025-08-07T12:55:38Z'
+    'Date': 'Thu, 07 Aug 2025 12:55:38 GMT'
+[2025-08-07T12:55:39.500+0000] {_universal.py:511} INFO - Request URL: 'https://management.azure.com/subscriptions/0a94de80-6d3b-49f2-b3e9-ec5818862801/resourceGroups/buas-y2/providers/Microsoft.MachineLearningServices/workspaces/CV9-2025/data/bigger-segmentation-dataset-only-roots/versions/1?api-version=REDACTED'
+Request method: 'GET'
+Request headers:
+    'Accept': 'application/json'
+    'x-ms-client-request-id': 'd1bea36a-738d-11f0-a06c-067959f88a1e'
+    'User-Agent': 'azure-ai-ml/1.28.1 azsdk-python-mgmt-machinelearningservices/0.1.0 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+[2025-08-07T12:55:40.128+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-cache'
+    'Pragma': 'no-cache'
+    'Content-Length': '1023'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Vary': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-reads': '249'
+    'x-ms-operation-identifier': 'REDACTED'
+    'Request-Context': 'REDACTED'
+    'x-ms-response-type': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'azureml-served-by-cluster': 'REDACTED'
+    'x-request-time': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-global-reads': 'REDACTED'
+    'x-ms-request-id': '621b1bef-aa80-4ef3-bbfd-e59b95370ea0'
+    'x-ms-correlation-request-id': 'REDACTED'
+    'x-ms-routing-request-id': 'REDACTED'
+    'X-Cache': 'REDACTED'
+    'X-MSEdge-Ref': 'Ref A: 9C982BEA5EC24B3499BC2FD45CB84E9B Ref B: CPH011050219036 Ref C: 2025-08-07T12:55:38Z'
+    'Date': 'Thu, 07 Aug 2025 12:55:38 GMT'
+[2025-08-07T12:55:40.131+0000] {_universal.py:511} INFO - Request URL: 'https://management.azure.com/subscriptions/0a94de80-6d3b-49f2-b3e9-ec5818862801/resourceGroups/buas-y2/providers/Microsoft.MachineLearningServices/workspaces/CV9-2025/environments/my-custom-env-2/versions/1.11?api-version=REDACTED'
+Request method: 'GET'
+Request headers:
+    'Accept': 'application/json'
+    'x-ms-client-request-id': 'd21efe4a-738d-11f0-a06c-067959f88a1e'
+    'User-Agent': 'azure-ai-ml/1.28.1 azsdk-python-mgmt-machinelearningservices/0.1.0 Python/3.10.14 (Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36)'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+[2025-08-07T12:55:40.539+0000] {_universal.py:554} INFO - Response status: 200
+Response headers:
+    'Cache-Control': 'no-cache'
+    'Pragma': 'no-cache'
+    'Content-Length': '1740'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Vary': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-reads': '249'
+    'x-ms-operation-identifier': 'REDACTED'
+    'Request-Context': 'REDACTED'
+    'x-ms-response-type': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'azureml-served-by-cluster': 'REDACTED'
+    'x-request-time': 'REDACTED'
+    'x-ms-ratelimit-remaining-subscription-global-reads': 'REDACTED'
+    'x-ms-request-id': '38cac996-b2a6-494e-9fa6-1219a0b788dc'
+    'x-ms-correlation-request-id': 'REDACTED'
+    'x-ms-routing-request-id': 'REDACTED'
+    'X-Cache': 'REDACTED'
+    'X-MSEdge-Ref': 'Ref A: 70DE358D46A042BCAF90E9398D853085 Ref B: CPH011050219036 Ref C: 2025-08-07T12:55:39Z'
+    'Date': 'Thu, 07 Aug 2025 12:55:39 GMT'
+[2025-08-07T12:55:40.551+0000] {logging_mixin.py:188} INFO - 📦 Using model: axonrooter-finetuned v11
+[2025-08-07T12:55:40.553+0000] {logging_mixin.py:188} INFO - 📊 Using dataset: bigger-segmentation-dataset-only-roots v1
+[2025-08-07T12:55:40.555+0000] {logging_mixin.py:188} INFO - 🔧 Environment: my-custom-env-2 v1.11
+[2025-08-07T12:55:40.560+0000] {_attr_dict.py:122} DEBUG - setting search_space to {'learning_rate': {'type': 'uniform', 'min_value': 0.0001, 'max_value': 0.01}, 'batch_size': {'type': 'choice', 'values': [8, 16, 32]}, 'optimizer': {'type': 'choice', 'values': ['adam', 'sgd', 'rmsprop']}, 'patch_size': {'type': 'choice', 'values': [256]}, 'epochs': {'type': 'choice', 'values': [10]}, 'early_stopping_patience': {'type': 'choice', 'values': [3, 5]}}
+[2025-08-07T12:55:40.563+0000] {logging_mixin.py:188} INFO - 🚀 Submitting hyperparameter sweep job...
+[2025-08-07T12:55:41.040+0000] {log.py:232} WARNING - Class AutoDeleteSettingSchema: This is an experimental class, and may change at any time. Please see https://aka.ms/azuremlexperimental for more information.
+[2025-08-07T12:55:41.047+0000] {log.py:232} WARNING - Class AutoDeleteConditionSchema: This is an experimental class, and may change at any time. Please see https://aka.ms/azuremlexperimental for more information.
+[2025-08-07T12:55:41.054+0000] {log.py:232} WARNING - Class BaseAutoDeleteSettingSchema: This is an experimental class, and may change at any time. Please see https://aka.ms/azuremlexperimental for more information.
+[2025-08-07T12:55:41.065+0000] {log.py:232} WARNING - Class IntellectualPropertySchema: This is an experimental class, and may change at any time. Please see https://aka.ms/azuremlexperimental for more information.
+[2025-08-07T12:55:41.073+0000] {log.py:232} WARNING - Class ProtectionLevelSchema: This is an experimental class, and may change at any time. Please see https://aka.ms/azuremlexperimental for more information.
+[2025-08-07T12:55:41.081+0000] {log.py:232} WARNING - Class BaseIntellectualPropertySchema: This is an experimental class, and may change at any time. Please see https://aka.ms/azuremlexperimental for more information.
+[2025-08-07T12:55:41.090+0000] {_attr_dict.py:122} DEBUG - setting search_space to {'learning_rate': {'type': 'uniform', 'min_value': 0.0001, 'max_value': 0.01}, 'batch_size': {'type': 'choice', 'values': [8, 16, 32]}, 'optimizer': {'type': 'choice', 'values': ['adam', 'sgd', 'rmsprop']}, 'patch_size': {'type': 'choice', 'values': [256]}, 'epochs': {'type': 'choice', 'values': [10]}, 'early_stopping_patience': {'type': 'choice', 'values': [3, 5]}}
+[2025-08-07T12:55:41.091+0000] {_attr_dict.py:109} DEBUG - getting schema_ignored
+[2025-08-07T12:55:41.092+0000] {_attr_dict.py:122} DEBUG - setting schema_ignored to {}
+[2025-08-07T12:55:41.112+0000] {log.py:232} WARNING - Warning: the provided asset name 'my-custom-env-2' will not be used for anonymous registration
+[2025-08-07T12:55:41.120+0000] {log.py:232} WARNING - Warning: the provided asset name 'my-custom-env-2' will not be used for anonymous registration
+[2025-08-07T12:55:41.124+0000] {log.py:232} WARNING - Warnings: [search_space: Unknown field.]
+[2025-08-07T12:55:41.130+0000] {logging_mixin.py:188} INFO - ❌ Failed to submit hyperparameter sweep: {
+  "result": "Failed",
+  "errors": [
+    {
+      "message": "Can't find directory or file in resolved absolute path: /opt/***/azureml:./AxonRooter/src/axonrooter.; Not a valid URL.; In order to specify a git path, please provide the correct path prefixed with 'git+\n; In order to specify an existing codes, please provide the correct registry path prefixed with 'azureml://':\n; In order to specify an existing codes, please provide the correct registry path prefixed with 'azureml://':\n; Could not parse ./AxonRooter/src/axonrooter. If providing an ARM id, it should start with a '/'.",
+      "path": "component.code",
+      "value": "azureml:./AxonRooter/src/axonrooter"
+    }
+  ],
+  "warnings": [
+    {
+      "message": "Unknown field.",
+      "path": "search_space",
+      "value": {
+        "learning_rate": {
+          "type": "uniform",
+          "min_value": 0.0001,
+          "max_value": 0.01
+        },
+        "batch_size": {
+          "type": "choice",
+          "values": [
+            8,
+            16,
+            32
+          ]
+        },
+        "optimizer": {
+          "type": "choice",
+          "values": [
+            "adam",
+            "sgd",
+            "rmsprop"
+          ]
+        },
+        "patch_size": {
+          "type": "choice",
+          "values": [
+            256
+          ]
+        },
+        "epochs": {
+          "type": "choice",
+          "values": [
+            10
+          ]
+        },
+        "early_stopping_patience": {
+          "type": "choice",
+          "values": [
+            3,
+            5
+          ]
+        }
+      }
+    }
+  ]
+}
+[2025-08-07T12:55:41.132+0000] {logging_mixin.py:188} INFO - Full traceback: Traceback (most recent call last):
+  File "/home/***/.local/lib/python3.10/site-packages/azure/ai/ml/operations/_job_operations.py", line 677, in create_or_update
+    self._validate(job, raise_on_failure=True)
+  File "/home/***/.local/lib/python3.10/site-packages/azure/ai/ml/_telemetry/activity.py", line 371, in wrapper
+    return_value = f(*args, **kwargs)
+  File "/home/***/.local/lib/python3.10/site-packages/azure/ai/ml/operations/_job_operations.py", line 579, in _validate
+    validation_result = job._validate(raise_error=raise_on_failure)
+  File "/home/***/.local/lib/python3.10/site-packages/azure/ai/ml/entities/_validation/schema.py", line 120, in _validate
+    return self._try_raise(result, raise_error=raise_error)
+  File "/home/***/.local/lib/python3.10/site-packages/azure/ai/ml/entities/_validation/schema.py", line 107, in _try_raise
+    return validation_result.try_raise(raise_error=raise_error, error_func=cls._create_validation_error)
+  File "/home/***/.local/lib/python3.10/site-packages/azure/ai/ml/entities/_validation/core.py", line 253, in try_raise
+    raise error_func(
+azure.ai.ml.exceptions.ValidationException: {
+  "result": "Failed",
+  "errors": [
+    {
+      "message": "Can't find directory or file in resolved absolute path: /opt/***/azureml:./AxonRooter/src/axonrooter.; Not a valid URL.; In order to specify a git path, please provide the correct path prefixed with 'git+\n; In order to specify an existing codes, please provide the correct registry path prefixed with 'azureml://':\n; In order to specify an existing codes, please provide the correct registry path prefixed with 'azureml://':\n; Could not parse ./AxonRooter/src/axonrooter. If providing an ARM id, it should start with a '/'.",
+      "path": "component.code",
+      "value": "azureml:./AxonRooter/src/axonrooter"
+    }
+  ],
+  "warnings": [
+    {
+      "message": "Unknown field.",
+      "path": "search_space",
+      "value": {
+        "learning_rate": {
+          "type": "uniform",
+          "min_value": 0.0001,
+          "max_value": 0.01
+        },
+        "batch_size": {
+          "type": "choice",
+          "values": [
+            8,
+            16,
+            32
+          ]
+        },
+        "optimizer": {
+          "type": "choice",
+          "values": [
+            "adam",
+            "sgd",
+            "rmsprop"
+          ]
+        },
+        "patch_size": {
+          "type": "choice",
+          "values": [
+            256
+          ]
+        },
+        "epochs": {
+          "type": "choice",
+          "values": [
+            10
+          ]
+        },
+        "early_stopping_patience": {
+          "type": "choice",
+          "values": [
+            3,
+            5
+          ]
+        }
+      }
+    }
+  ]
+}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/***/dags/hyperparameter_tuning_dag.py", line 206, in submit_hyperparameter_sweep
+    submitted_job = ml_client.jobs.create_or_update(
+  File "/home/***/.local/lib/python3.10/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
+    return func(*args, **kwargs)
+  File "/home/***/.local/lib/python3.10/site-packages/azure/ai/ml/_telemetry/activity.py", line 371, in wrapper
+    return_value = f(*args, **kwargs)
+  File "/home/***/.local/lib/python3.10/site-packages/azure/ai/ml/operations/_job_operations.py", line 682, in create_or_update
+    log_and_raise_error(ex)
+  File "/home/***/.local/lib/python3.10/site-packages/azure/ai/ml/_exception_helper.py", line 337, in log_and_raise_error
+    raise MlException(message=formatted_error, no_personal_data_message=formatted_error)
+azure.ai.ml.exceptions.MlException: {
+  "result": "Failed",
+  "errors": [
+    {
+      "message": "Can't find directory or file in resolved absolute path: /opt/***/azureml:./AxonRooter/src/axonrooter.; Not a valid URL.; In order to specify a git path, please provide the correct path prefixed with 'git+\n; In order to specify an existing codes, please provide the correct registry path prefixed with 'azureml://':\n; In order to specify an existing codes, please provide the correct registry path prefixed with 'azureml://':\n; Could not parse ./AxonRooter/src/axonrooter. If providing an ARM id, it should start with a '/'.",
+      "path": "component.code",
+      "value": "azureml:./AxonRooter/src/axonrooter"
+    }
+  ],
+  "warnings": [
+    {
+      "message": "Unknown field.",
+      "path": "search_space",
+      "value": {
+        "learning_rate": {
+          "type": "uniform",
+          "min_value": 0.0001,
+          "max_value": 0.01
+        },
+        "batch_size": {
+          "type": "choice",
+          "values": [
+            8,
+            16,
+            32
+          ]
+        },
+        "optimizer": {
+          "type": "choice",
+          "values": [
+            "adam",
+            "sgd",
+            "rmsprop"
+          ]
+        },
+        "patch_size": {
+          "type": "choice",
+          "values": [
+            256
+          ]
+        },
+        "epochs": {
+          "type": "choice",
+          "values": [
+            10
+          ]
+        },
+        "early_stopping_patience": {
+          "type": "choice",
+          "values": [
+            3,
+            5
+          ]
+        }
+      }
+    }
+  ]
+}
+[2025-08-07T12:55:41.133+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-08-07T12:55:41.134+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/operations/_job_operations.py", line 677, in create_or_update
+    self._validate(job, raise_on_failure=True)
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/_telemetry/activity.py", line 371, in wrapper
+    return_value = f(*args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/operations/_job_operations.py", line 579, in _validate
+    validation_result = job._validate(raise_error=raise_on_failure)
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/entities/_validation/schema.py", line 120, in _validate
+    return self._try_raise(result, raise_error=raise_error)
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/entities/_validation/schema.py", line 107, in _try_raise
+    return validation_result.try_raise(raise_error=raise_error, error_func=cls._create_validation_error)
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/entities/_validation/core.py", line 253, in try_raise
+    raise error_func(
+azure.ai.ml.exceptions.ValidationException: {
+  "result": "Failed",
+  "errors": [
+    {
+      "message": "Can't find directory or file in resolved absolute path: /opt/***/azureml:./AxonRooter/src/axonrooter.; Not a valid URL.; In order to specify a git path, please provide the correct path prefixed with 'git+\n; In order to specify an existing codes, please provide the correct registry path prefixed with 'azureml://':\n; In order to specify an existing codes, please provide the correct registry path prefixed with 'azureml://':\n; Could not parse ./AxonRooter/src/axonrooter. If providing an ARM id, it should start with a '/'.",
+      "path": "component.code",
+      "value": "azureml:./AxonRooter/src/axonrooter"
+    }
+  ],
+  "warnings": [
+    {
+      "message": "Unknown field.",
+      "path": "search_space",
+      "value": {
+        "learning_rate": {
+          "type": "uniform",
+          "min_value": 0.0001,
+          "max_value": 0.01
+        },
+        "batch_size": {
+          "type": "choice",
+          "values": [
+            8,
+            16,
+            32
+          ]
+        },
+        "optimizer": {
+          "type": "choice",
+          "values": [
+            "adam",
+            "sgd",
+            "rmsprop"
+          ]
+        },
+        "patch_size": {
+          "type": "choice",
+          "values": [
+            256
+          ]
+        },
+        "epochs": {
+          "type": "choice",
+          "values": [
+            10
+          ]
+        },
+        "early_stopping_patience": {
+          "type": "choice",
+          "values": [
+            3,
+            5
+          ]
+        }
+      }
+    }
+  ]
+}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/hyperparameter_tuning_dag.py", line 206, in submit_hyperparameter_sweep
+    submitted_job = ml_client.jobs.create_or_update(
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
+    return func(*args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/_telemetry/activity.py", line 371, in wrapper
+    return_value = f(*args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/operations/_job_operations.py", line 682, in create_or_update
+    log_and_raise_error(ex)
+  File "/home/airflow/.local/lib/python3.10/site-packages/azure/ai/ml/_exception_helper.py", line 337, in log_and_raise_error
+    raise MlException(message=formatted_error, no_personal_data_message=formatted_error)
+azure.ai.ml.exceptions.MlException: {
+  "result": "Failed",
+  "errors": [
+    {
+      "message": "Can't find directory or file in resolved absolute path: /opt/***/azureml:./AxonRooter/src/axonrooter.; Not a valid URL.; In order to specify a git path, please provide the correct path prefixed with 'git+\n; In order to specify an existing codes, please provide the correct registry path prefixed with 'azureml://':\n; In order to specify an existing codes, please provide the correct registry path prefixed with 'azureml://':\n; Could not parse ./AxonRooter/src/axonrooter. If providing an ARM id, it should start with a '/'.",
+      "path": "component.code",
+      "value": "azureml:./AxonRooter/src/axonrooter"
+    }
+  ],
+  "warnings": [
+    {
+      "message": "Unknown field.",
+      "path": "search_space",
+      "value": {
+        "learning_rate": {
+          "type": "uniform",
+          "min_value": 0.0001,
+          "max_value": 0.01
+        },
+        "batch_size": {
+          "type": "choice",
+          "values": [
+            8,
+            16,
+            32
+          ]
+        },
+        "optimizer": {
+          "type": "choice",
+          "values": [
+            "adam",
+            "sgd",
+            "rmsprop"
+          ]
+        },
+        "patch_size": {
+          "type": "choice",
+          "values": [
+            256
+          ]
+        },
+        "epochs": {
+          "type": "choice",
+          "values": [
+            10
+          ]
+        },
+        "early_stopping_patience": {
+          "type": "choice",
+          "values": [
+            3,
+            5
+          ]
+        }
+      }
+    }
+  ]
+}
+[2025-08-07T12:55:41.144+0000] {taskinstance.py:562} DEBUG - Task Duration set to 4.792233
+[2025-08-07T12:55:41.146+0000] {taskinstance.py:584} DEBUG - Clearing next_method and next_kwargs.
+[2025-08-07T12:55:41.147+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=axonrooter_monthly_hyperparameter_tuning, task_id=submit_hyperparameter_sweep, run_id=manual__2025-08-06T14:33:08.743521+00:00, execution_date=20250806T143308, start_date=20250807T125536, end_date=20250807T125541
+[2025-08-07T12:55:41.162+0000] {cli_action_loggers.py:88} DEBUG - Calling callbacks: []
+[2025-08-07T12:55:41.163+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 18 for task submit_hyperparameter_sweep ({
+  "result": "Failed",
+  "errors": [
+    {
+      "message": "Can't find directory or file in resolved absolute path: /opt/***/azureml:./AxonRooter/src/axonrooter.; Not a valid URL.; In order to specify a git path, please provide the correct path prefixed with 'git+\n; In order to specify an existing codes, please provide the correct registry path prefixed with 'azureml://':\n; In order to specify an existing codes, please provide the correct registry path prefixed with 'azureml://':\n; Could not parse ./AxonRooter/src/axonrooter. If providing an ARM id, it should start with a '/'.",
+      "path": "component.code",
+      "value": "azureml:./AxonRooter/src/axonrooter"
+    }
+  ],
+  "warnings": [
+    {
+      "message": "Unknown field.",
+      "path": "search_space",
+      "value": {
+        "learning_rate": {
+          "type": "uniform",
+          "min_value": 0.0001,
+          "max_value": 0.01
+        },
+        "batch_size": {
+          "type": "choice",
+          "values": [
+            8,
+            16,
+            32
+          ]
+        },
+        "optimizer": {
+          "type": "choice",
+          "values": [
+            "adam",
+            "sgd",
+            "rmsprop"
+          ]
+        },
+        "patch_size": {
+          "type": "choice",
+          "values": [
+            256
+          ]
+        },
+        "epochs": {
+          "type": "choice",
+          "values": [
+            10
+          ]
+        },
+        "early_stopping_patience": {
+          "type": "choice",
+          "values": [
+            3,
+            5
+          ]
+        }
+      }
+    }
+  ]
+}; 78)
+[2025-08-07T12:55:41.186+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2025-08-07T12:55:41.210+0000] {dagrun.py:932} DEBUG - number of tis tasks for <DagRun axonrooter_monthly_hyperparameter_tuning @ 2025-08-06 14:33:08.743521+00:00: manual__2025-08-06T14:33:08.743521+00:00, state:running, queued_at: 2025-08-06 14:33:08.791012+00:00. externally triggered: True>: 5 task(s)
+[2025-08-07T12:55:41.211+0000] {dagrun.py:953} DEBUG - number of scheduleable tasks for <DagRun axonrooter_monthly_hyperparameter_tuning @ 2025-08-06 14:33:08.743521+00:00: manual__2025-08-06T14:33:08.743521+00:00, state:running, queued_at: 2025-08-06 14:33:08.791012+00:00. externally triggered: True>: 5 task(s)
+[2025-08-07T12:55:41.212+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-07T12:55:41.213+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Ready To Reschedule' PASSED: True, Task is not in reschedule mode.
+[2025-08-07T12:55:41.214+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'submit_hyperparameter_sweep'}
+[2025-08-07T12:55:41.214+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion manual__2025-08-06T14:33:08.743521+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'submit_hyperparameter_sweep'}
+[2025-08-07T12:55:41.215+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.wait_for_sweep_completion manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-07T12:55:41.216+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-07T12:55:41.218+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'wait_for_sweep_completion'}
+[2025-08-07T12:55:41.219+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters manual__2025-08-06T14:33:08.743521+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'wait_for_sweep_completion'}
+[2025-08-07T12:55:41.220+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.extract_best_hyperparameters manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-07T12:55:41.222+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-07T12:55:41.223+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'extract_best_hyperparameters'}
+[2025-08-07T12:55:41.224+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations manual__2025-08-06T14:33:08.743521+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'extract_best_hyperparameters'}
+[2025-08-07T12:55:41.224+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.generate_visualizations manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-07T12:55:41.225+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-07T12:55:41.226+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Trigger Rule' PASSED: False, Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'generate_visualizations'}
+[2025-08-07T12:55:41.226+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion manual__2025-08-06T14:33:08.743521+00:00 [None]>, dependency 'Trigger Rule' FAILED: Task's trigger rule 'all_success' requires all upstream tasks to have succeeded, but found 1 non-success(es). upstream_states=_UpstreamTIStates(success=0, skipped=0, failed=0, upstream_failed=0, removed=0, done=0, success_setup=0, skipped_setup=0), upstream_task_ids={'generate_visualizations'}
+[2025-08-07T12:55:41.227+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.notify_completion manual__2025-08-06T14:33:08.743521+00:00 [None]> dependency 'Not In Retry Period' PASSED: True, The task instance was not marked for retrying.
+[2025-08-07T12:55:41.228+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [up_for_retry]> dependency 'Previous Dagrun State' PASSED: True, The task did not have depends_on_past set.
+[2025-08-07T12:55:41.228+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [up_for_retry]> dependency 'Trigger Rule' PASSED: True, The task instance did not have any upstream tasks.
+[2025-08-07T12:55:41.229+0000] {taskinstance.py:2088} DEBUG - <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [up_for_retry]> dependency 'Not In Retry Period' PASSED: False, Task is not ready for retry yet but will be retried automatically. Current date is 2025-08-07T12:55:41.229193+00:00 and task will be retried at 2025-08-07T13:05:41.144919+00:00.
+[2025-08-07T12:55:41.229+0000] {taskinstance.py:2066} DEBUG - Dependencies not met for <TaskInstance: axonrooter_monthly_hyperparameter_tuning.submit_hyperparameter_sweep manual__2025-08-06T14:33:08.743521+00:00 [up_for_retry]>, dependency 'Not In Retry Period' FAILED: Task is not ready for retry yet but will be retried automatically. Current date is 2025-08-07T12:55:41.229193+00:00 and task will be retried at 2025-08-07T13:05:41.144919+00:00.
+[2025-08-07T12:55:41.237+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-08-07T12:55:41.239+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

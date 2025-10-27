@@ -1,0 +1,60 @@
+[2025-08-28T01:22:46.436+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.434+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59449)
+[2025-08-28T01:22:46.440+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.440+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59449
+[2025-08-28T01:22:46.455+0000] {processor.py:161} INFO - Started process (PID=59449) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T01:22:46.457+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py for tasks to queue
+[2025-08-28T01:22:46.460+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.459+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T01:22:46.464+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.464+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T01:22:46.487+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.486+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_setup_teardown_taskflow>
+[2025-08-28T01:22:46.488+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown_taskflow' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T01:22:46.492+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.491+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T01:22:46.493+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.493+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T01:22:46.519+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.519+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_setup_teardown_taskflow) changed
+[2025-08-28T01:22:46.545+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.544+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_setup_teardown_taskflow) is unchanged. Skipping writing to DB
+[2025-08-28T01:22:46.547+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.546+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T01:22:46.600+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.600+0000] {dag.py:3954} INFO - Setting next_dagrun for example_setup_teardown_taskflow to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T01:22:46.652+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py took 0.218 seconds
+[2025-08-28T10:11:06.216+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.215+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59514)
+[2025-08-28T10:11:06.220+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.220+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59514
+[2025-08-28T10:11:06.238+0000] {processor.py:161} INFO - Started process (PID=59514) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T10:11:06.240+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py for tasks to queue
+[2025-08-28T10:11:06.244+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.244+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T10:11:06.249+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.249+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T10:11:06.275+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.274+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_setup_teardown_taskflow>
+[2025-08-28T10:11:06.277+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown_taskflow' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T10:11:06.283+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.282+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:06.285+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.284+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:06.315+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.314+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_setup_teardown_taskflow) changed
+[2025-08-28T10:11:06.345+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.344+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_setup_teardown_taskflow) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:06.348+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.347+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:06.407+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.406+0000] {dag.py:3954} INFO - Setting next_dagrun for example_setup_teardown_taskflow to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:11:06.461+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py took 0.247 seconds
+[2025-08-28T10:11:43.770+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.769+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59586)
+[2025-08-28T10:11:43.775+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.774+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59586
+[2025-08-28T10:11:43.794+0000] {processor.py:161} INFO - Started process (PID=59586) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T10:11:43.796+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py for tasks to queue
+[2025-08-28T10:11:43.799+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.799+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T10:11:43.803+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.803+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T10:11:43.830+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.829+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_setup_teardown_taskflow>
+[2025-08-28T10:11:43.832+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown_taskflow' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T10:11:43.837+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.836+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:43.840+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.839+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:43.873+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.872+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_setup_teardown_taskflow) changed
+[2025-08-28T10:11:43.910+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.909+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_setup_teardown_taskflow) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:43.916+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.915+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:43.977+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.976+0000] {dag.py:3954} INFO - Setting next_dagrun for example_setup_teardown_taskflow to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:11:44.037+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py took 0.268 seconds
+[2025-08-28T10:12:15.891+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.890+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59652)
+[2025-08-28T10:12:15.896+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.896+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59652
+[2025-08-28T10:12:15.915+0000] {processor.py:161} INFO - Started process (PID=59652) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T10:12:15.918+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py for tasks to queue
+[2025-08-28T10:12:15.924+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.924+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T10:12:15.928+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.928+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T10:12:15.957+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.956+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: example_setup_teardown_taskflow>
+[2025-08-28T10:12:15.958+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown_taskflow' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-08-28T10:12:15.964+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.964+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:12:15.966+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.966+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:12:15.997+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.996+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (example_setup_teardown_taskflow) changed
+[2025-08-28T10:12:16.026+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.025+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (example_setup_teardown_taskflow) is unchanged. Skipping writing to DB
+[2025-08-28T10:12:16.028+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.028+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:12:16.079+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.079+0000] {dag.py:3954} INFO - Setting next_dagrun for example_setup_teardown_taskflow to 2025-08-27 00:00:00+00:00, run_after=2025-08-28 00:00:00+00:00
+[2025-08-28T10:12:16.128+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py took 0.238 seconds

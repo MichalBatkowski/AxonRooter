@@ -1,0 +1,60 @@
+[2025-08-28T01:22:46.132+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.130+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59448)
+[2025-08-28T01:22:46.135+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.135+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59448
+[2025-08-28T01:22:46.150+0000] {processor.py:161} INFO - Started process (PID=59448) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T01:22:46.153+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py for tasks to queue
+[2025-08-28T01:22:46.155+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.155+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T01:22:46.161+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.161+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T01:22:46.190+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.188+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: tutorial_taskflow_api_virtualenv>
+[2025-08-28T01:22:46.193+0000] {processor.py:840} INFO - DAG(s) 'tutorial_taskflow_api_virtualenv' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T01:22:46.198+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.198+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T01:22:46.205+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.205+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T01:22:46.232+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.231+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (tutorial_taskflow_api_virtualenv) changed
+[2025-08-28T01:22:46.253+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.252+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (tutorial_taskflow_api_virtualenv) is unchanged. Skipping writing to DB
+[2025-08-28T01:22:46.255+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.254+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T01:22:46.285+0000] {logging_mixin.py:188} INFO - [2025-08-28T01:22:46.284+0000] {dag.py:3954} INFO - Setting next_dagrun for tutorial_taskflow_api_virtualenv to None, run_after=None
+[2025-08-28T01:22:46.335+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py took 0.206 seconds
+[2025-08-28T10:11:06.108+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.106+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59513)
+[2025-08-28T10:11:06.114+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.114+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59513
+[2025-08-28T10:11:06.133+0000] {processor.py:161} INFO - Started process (PID=59513) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T10:11:06.138+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py for tasks to queue
+[2025-08-28T10:11:06.143+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.142+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T10:11:06.150+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.150+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T10:11:06.179+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.177+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: tutorial_taskflow_api_virtualenv>
+[2025-08-28T10:11:06.181+0000] {processor.py:840} INFO - DAG(s) 'tutorial_taskflow_api_virtualenv' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T10:11:06.184+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.184+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:06.186+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.186+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:06.211+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.211+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (tutorial_taskflow_api_virtualenv) changed
+[2025-08-28T10:11:06.234+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.234+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (tutorial_taskflow_api_virtualenv) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:06.237+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.236+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:06.271+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:06.270+0000] {dag.py:3954} INFO - Setting next_dagrun for tutorial_taskflow_api_virtualenv to None, run_after=None
+[2025-08-28T10:11:06.321+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py took 0.215 seconds
+[2025-08-28T10:11:43.388+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.387+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59585)
+[2025-08-28T10:11:43.392+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.392+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59585
+[2025-08-28T10:11:43.410+0000] {processor.py:161} INFO - Started process (PID=59585) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T10:11:43.412+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py for tasks to queue
+[2025-08-28T10:11:43.415+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.414+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T10:11:43.419+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.419+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T10:11:43.451+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.448+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: tutorial_taskflow_api_virtualenv>
+[2025-08-28T10:11:43.453+0000] {processor.py:840} INFO - DAG(s) 'tutorial_taskflow_api_virtualenv' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T10:11:43.459+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.458+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:11:43.460+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.460+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:11:43.489+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.489+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (tutorial_taskflow_api_virtualenv) changed
+[2025-08-28T10:11:43.512+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.512+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (tutorial_taskflow_api_virtualenv) is unchanged. Skipping writing to DB
+[2025-08-28T10:11:43.517+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.517+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:11:43.550+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:11:43.550+0000] {dag.py:3954} INFO - Setting next_dagrun for tutorial_taskflow_api_virtualenv to None, run_after=None
+[2025-08-28T10:11:43.601+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py took 0.215 seconds
+[2025-08-28T10:12:15.889+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.887+0000] {settings.py:250} DEBUG - Setting up DB connection pool (PID 59651)
+[2025-08-28T10:12:15.892+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.892+0000] {settings.py:330} DEBUG - settings.prepare_engine_args(): Using pool settings. pool_size=5, max_overflow=10, pool_recycle=1800, pid=59651
+[2025-08-28T10:12:15.911+0000] {processor.py:161} INFO - Started process (PID=59651) to work on /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T10:12:15.918+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py for tasks to queue
+[2025-08-28T10:12:15.924+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.924+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T10:12:15.928+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.927+0000] {dagbag.py:337} DEBUG - Importing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T10:12:15.965+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.960+0000] {dagbag.py:511} DEBUG - Loaded DAG <DAG: tutorial_taskflow_api_virtualenv>
+[2025-08-28T10:12:15.968+0000] {processor.py:840} INFO - DAG(s) 'tutorial_taskflow_api_virtualenv' retrieved from /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-08-28T10:12:15.972+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.972+0000] {dagbag.py:667} DEBUG - Running dagbag.sync_to_db with retries. Try 1 of 3
+[2025-08-28T10:12:15.975+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:15.974+0000] {dagbag.py:672} DEBUG - Calling the DAG.bulk_sync_to_db method
+[2025-08-28T10:12:16.004+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.003+0000] {serialized_dag.py:166} DEBUG - Checking if DAG (tutorial_taskflow_api_virtualenv) changed
+[2025-08-28T10:12:16.026+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.025+0000] {serialized_dag.py:177} DEBUG - Serialized DAG (tutorial_taskflow_api_virtualenv) is unchanged. Skipping writing to DB
+[2025-08-28T10:12:16.028+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.028+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-28T10:12:16.057+0000] {logging_mixin.py:188} INFO - [2025-08-28T10:12:16.057+0000] {dag.py:3954} INFO - Setting next_dagrun for tutorial_taskflow_api_virtualenv to None, run_after=None
+[2025-08-28T10:12:16.106+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py took 0.219 seconds
